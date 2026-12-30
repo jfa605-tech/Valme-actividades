@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow"><title>My workbook</title>
+<meta name="robots" content="noindex,nofollow"><title>My workbook / Mi cuaderno</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232463d1'/%3E%3Cpath d='M16 5l3.3 7 7.7.9-5.700 5.200 1.500 7.600L16 21.900l-6.800 3.800 1.500-7.600L5 12.900l7.700-.9z' fill='%23ffd23f'/%3E%3C/svg%3E">
 <!-- Voices: Kokoro-82M (Apache 2.0) and Piper es_ES sharvard, trained on the Sharvard corpus (CC BY 3.0) -->
 <!-- Andika font: Copyright (c) 2004-2022 SIL International, SIL Open Font License 1.1 -->
@@ -41,8 +41,8 @@ h1,h2,p{margin:0}h1{font-size:40px;line-height:1.15;text-wrap:balance}h2{font-si
 .stars{font-size:26px;letter-spacing:2px;color:#cfd6e6}.stars b{color:#f2a900}
 .meta{color:var(--soft);font-size:18px}
 /* exercise */
-.dots{display:flex;gap:6px;min-width:0;flex:1;justify-content:center}.dots i{flex:0 1 30px;min-width:6px;height:14px;border-radius:7px;background:#dbe3f2}.dots i.r{background:var(--ok)}.dots i.w{background:#f0a13a}.dots i.now{background:#fff;box-shadow:inset 0 0 0 4px var(--c)}
-.sheet{background:#fff;border:3px solid var(--c);border-radius:22px;padding:26px 28px;min-height:480px;display:flex;flex-direction:column;gap:20px}
+.dots{display:flex;gap:6px;min-width:0;flex:1;justify-content:center}.dots i{flex:0 1 30px;min-width:6px;height:14px;border-radius:7px;background:#dbe3f2}.dots i.r{background:var(--ok)}.dots i.w{background:#f0a13a}.dots i.s{background:repeating-linear-gradient(90deg,#9aa6c4 0 5px,#dbe3f2 5px 9px)}.dots i.now{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--c)}
+.sheet:has(.tr){gap:16px}.sheet{background:#fff;border:3px solid var(--c);border-radius:22px;padding:26px 28px;min-height:480px;display:flex;flex-direction:column;gap:20px}
 .q{display:flex;align-items:center;gap:16px}.q h2{flex:1}
 .say{flex:none;width:60px;height:60px;border-radius:50%;background:var(--c);display:grid;place-items:center}.say svg{width:32px;height:32px}
 .img{text-align:center;font-size:64px;line-height:1.3}.img .sum{font-size:68px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -58,7 +58,7 @@ h1,h2,p{margin:0}h1{font-size:40px;line-height:1.15;text-wrap:balance}h2{font-si
 .opt:disabled{cursor:default}
 .shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 .slot{min-height:84px;border-bottom:4px solid var(--c);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:8px}
-.slot.num{width:200px;margin:0 auto;font-size:56px;font-weight:700;line-height:1}
+.slot.num{min-height:72px;width:200px;margin:0 auto;font-size:56px;font-weight:700;line-height:1}
 .tiles{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;min-height:72px}
 .tile{min-width:64px;min-height:64px;padding:6px 20px;border-radius:14px;background:color-mix(in srgb,var(--c) 12%,#fff);border:3px solid var(--c);font-size:28px;font-weight:700}
 .tile.used{visibility:hidden}
@@ -75,6 +75,21 @@ h1,h2,p{margin:0}h1{font-size:40px;line-height:1.15;text-wrap:balance}h2{font-si
 .gap.on{height:auto;border:3px solid var(--c);border-radius:12px;padding:2px 14px;background:color-mix(in srgb,var(--c) 12%,#fff);font-weight:700;vertical-align:baseline;text-align:center}
 .gaps{font-size:28px;line-height:2.1}
 .col{display:inline-grid;text-align:right;font-size:60px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;border-bottom:5px solid var(--ink);padding:0 10px 4px}.col i{font-style:normal;margin-right:22px}
+/* two languages */
+.bi{display:inline-block;vertical-align:middle;line-height:1.15}.bi small{display:block}
+small[lang=es]{font-size:.72em;font-weight:400;color:var(--soft)}h1 small[lang=es]{font-size:.55em}
+.go small[lang=es]{color:#fff}.go:disabled small[lang=es]{color:#66708f}.msg small[lang=es]{color:inherit}
+.opt small[lang=es]{display:block;font-size:19px;line-height:1.2}.opt.big small[lang=es]{font-size:26px}.opt.pic1 small{font-size:19px}
+.q.tr{margin-top:-12px;padding-left:76px}.q.tr p{flex:1;font-size:21px;color:var(--soft)}.q.tr:has(.say){padding-left:8px;gap:24px}.q.tr .say{width:44px;height:44px;background:var(--soft)}.q.tr .say svg{width:24px;height:24px}
+.nav{padding:6px 16px}.foot .msg{text-align:center;font-size:21px}.readwrap .foot{flex-wrap:wrap}.readwrap .foot .msg{order:-1;flex:1 0 100%;min-height:52px}.readwrap .foot [data-back]{margin-right:auto}
+.row3{display:flex;gap:6px}.row3 .pic{width:84px;border:2px solid var(--ink);border-radius:8px}
+.centre{display:flex;align-items:center;gap:20px;width:100%;margin-bottom:16px;padding:10px 20px 10px 12px;background:#fff;border:3px solid var(--colour);border-radius:16px;text-align:left}.centre strong{flex:1;font-size:26px;color:var(--colour)}
+.bars i.half{opacity:.4}
+.cat{margin:22px 0 10px;color:var(--c)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.thumb{background:#fff;border:2px solid var(--ink);border-radius:14px;overflow:hidden;text-align:left}.thumb>span{display:block;padding:6px 12px 10px;font-weight:700;border-top:2px solid var(--ink)}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.sizes button{height:56px;border:3px solid #b8c4de;border-radius:14px;background:#fff;display:grid;place-items:center}.sizes i{border-radius:50%;background:var(--ink)}.sizes .sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff)}
+.pal.more{grid-template-columns:repeat(5,1fr);gap:8px}
 /* colouring */
 .studio{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px;align-items:start}
 .canvas{border:3px solid var(--ink);border-radius:18px;touch-action:none;cursor:crosshair}
@@ -92,13 +107,13 @@ td button{font-weight:700;text-decoration:underline;text-underline-offset:4px;mi
 .det{width:100%}.det td{white-space:normal;text-align:left;vertical-align:top}.det th{text-align:left}
 textarea{width:100%;height:90px;font:14px monospace;border:2px solid #b8c4de;border-radius:10px;padding:8px;margin:12px 0}
 .gate{max-width:460px;margin:8vh auto;text-align:center}
-@media(max-width:900px){.studio{grid-template-columns:1fr}.pal{grid-template-columns:repeat(6,1fr)}.readwrap{grid-template-columns:1fr}.readwrap .sheet{min-height:0}.side{display:grid;grid-template-columns:1fr 1fr}.side .pal,.side .go{grid-column:1/-1}.side .pal button{max-width:64px;margin:auto;width:100%}}
-@media(max-width:640px){body{font-size:18px}h1{font-size:28px}.cal{gap:4px}.day .num{min-width:26px;height:26px;line-height:26px;font-size:14px}.bars{gap:2px;padding:4px}.bars i{height:6px}.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:span 1}.mark,.wide .mark,.wide .pic{height:96px}.mark{font-size:40px}.sheet{padding:18px 16px}.match{gap:10px 16px}.pad{grid-template-columns:repeat(4,1fr)}.dots i{width:14px}.top{gap:8px;flex-wrap:wrap}.side{grid-template-columns:1fr}.wd{font-size:13px}.opts{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+@media(max-width:900px){.studio{grid-template-columns:1fr}.pal{grid-template-columns:repeat(6,1fr)}.pal.more{grid-template-columns:repeat(10,1fr)}.cname{grid-column:1/-1}.readwrap{grid-template-columns:1fr}.readwrap .sheet{min-height:0}.side{display:grid;grid-template-columns:1fr 1fr}.side .pal,.side .go{grid-column:1/-1}.side .pal button{max-width:64px;margin:auto;width:100%}}
+@media(max-width:640px){.foot{flex-wrap:wrap}.foot .msg{order:-1;flex-basis:100%}.q.tr{padding-left:0}.centre{gap:10px}.centre strong{font-size:20px}.row3 .pic{width:48px}.centre .meta{display:none}.pal.more{grid-template-columns:repeat(5,1fr)}body{font-size:18px}h1{font-size:28px}.cal{gap:4px}.day .num{min-width:26px;height:26px;line-height:26px;font-size:14px}.bars{gap:2px;padding:4px}.bars i{height:6px}.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:span 1}.mark,.wide .mark,.wide .pic{height:96px}.mark{font-size:40px}.sheet{padding:18px 16px}.match{gap:10px 16px}.pad{grid-template-columns:repeat(4,1fr)}.dots i{width:14px}.top{gap:8px;flex-wrap:wrap}.side{grid-template-columns:1fr}.wd{font-size:13px}.opts{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></head>
 <body><main id="app"></main><script>
 // In every multiple-choice item the FIRST option is the right one; the app shuffles them.
-const MONTH = { year: 2027, month: 0, name: 'January 2027' };
+const MONTH = { year: 2027, month: 0, name: 'January 2027', es: 'enero de 2027' };
 
 /* ---------- MATHS (English) ---------- */
 const MATHS = [
@@ -466,72 +481,64 @@ const BASIC = [
  ['Party','*cake 🎂,*balloon 🎈,*present 🎁,*star ⭐'],
 ];
 
-/* Segunda lectura */
-const READING2 = [
- ['La lista de deseos','Es el primer día del año. Inés escribe una lista. Quiere aprender a nadar, leer más cuentos y cuidar una planta. Su hermano pequeño también hace una lista, pero solo dibuja un helado.',
-  ['¿Qué quiere aprender Inés?','A nadar','A cocinar','A volar'],['¿Qué quiere cuidar?','Una planta','Un perro','Un helado'],['¿Qué dibuja su hermano?','Un helado','Una casa','Un cuento']],
- ['El guante perdido','Tomás ha perdido un guante azul en la nieve. Busca detrás del árbol, pero no está. Busca debajo del banco, pero tampoco. De pronto ve una ardilla. ¡Está durmiendo dentro del guante!',
-  ['¿Qué ha perdido Tomás?','Un guante','Un gorro','Una bota'],['¿De qué color es?','Azul','Rojo','Verde'],['¿Quién está dentro del guante?','Una ardilla','Un ratón','Un pájaro']],
- ['El ratón y el queso','Un ratón vive detrás de un armario. Por la noche huele un queso. Anda de puntillas para no despertar al gato. Da un mordisco y vuelve corriendo a su casa. ¡Qué rico estaba!',
-  ['¿Dónde vive el ratón?','Detrás de un armario','En un árbol','En el jardín'],['¿Por qué anda de puntillas?','Para no despertar al gato','Porque baila','Porque le duele un pie'],['¿Qué come?','Queso','Pan','Pescado']],
- ['La Luna cambia','La Luna no siempre se ve igual. A veces es redonda como una pelota. Otras veces parece una sonrisa. Y algunas noches no la vemos. La Luna no tiene luz propia: brilla porque el Sol la ilumina.',
-  ['¿Cómo es la Luna a veces?','Redonda como una pelota','Cuadrada como una caja','Larga como un lápiz'],['¿Quién ilumina la Luna?','El Sol','Las estrellas','Una lámpara'],['¿Vemos la Luna todas las noches?','No','Sí','Solo los lunes']],
- ['Carta a los Reyes','Queridos Reyes Magos: me llamo Bruno. Este año he ayudado mucho en casa. Me gustaría tener un puzle de animales y un libro de piratas. Os dejo tres vasos de leche y agua para los camellos. ¡Buen viaje!',
-  ['¿Quién escribe la carta?','Bruno','Un rey','Un pirata'],['¿Qué pide?','Un puzle y un libro','Una bici y un balón','Un perro y un gato'],['¿Para quién es el agua?','Para los camellos','Para Bruno','Para los Reyes']],
- ['El regalo pequeño','Alba recibe una caja muy pequeña. «¿Qué será?», piensa. Dentro hay una semilla y una nota. La nota dice: «Plántame y espera». En verano, la semilla es una planta más alta que Alba.',
-  ['¿Cómo es la caja?','Muy pequeña','Muy grande','Muy pesada'],['¿Qué hay dentro?','Una semilla y una nota','Un anillo','Una muñeca'],['¿Qué pasa en verano?','La planta es más alta que Alba','La semilla se pierde','Alba come la semilla']],
- ['Ruidos en el tejado','Esta noche hay ruidos en el tejado. ¡Toc, toc, toc! Mario tiene un poco de miedo. Su madre coge una linterna y miran por la ventana. No es un fantasma: es una rama que mueve el viento.',
-  ['¿Dónde se oyen los ruidos?','En el tejado','En la cocina','En la calle'],['¿Qué coge la madre?','Una linterna','Una escoba','Un paraguas'],['¿Qué hacía el ruido?','Una rama','Un fantasma','Un gato']],
- ['El estuche nuevo','Lucas tiene un estuche nuevo con doce lápices. En clase, Nadia no encuentra su lápiz rojo. Lucas le presta el suyo. Nadia dibuja una flor roja y se la regala. Lucas la pega en su cuaderno.',
-  ['¿Cuántos lápices tiene Lucas?','Doce','Dos','Veinte'],['¿Qué le presta a Nadia?','Un lápiz rojo','Una goma','Un cuaderno'],['¿Qué le regala Nadia?','Un dibujo de una flor','Un lápiz nuevo','Una pegatina']],
- ['El pulpo','El pulpo vive en el mar y tiene ocho brazos. No tiene huesos, por eso puede esconderse en agujeros muy pequeños. Cuando está en peligro, suelta tinta negra y se escapa. También puede cambiar de color.',
-  ['¿Cuántos brazos tiene el pulpo?','Ocho','Cuatro','Diez'],['¿Por qué cabe en agujeros pequeños?','Porque no tiene huesos','Porque es un bebé','Porque es negro'],['¿Qué suelta cuando hay peligro?','Tinta negra','Agua caliente','Arena']],
- ['La abeja Zoe','La abeja Zoe sale temprano de la colmena. Va de flor en flor y recoge néctar. Con el néctar, las abejas hacen miel. Hoy Zoe encuentra un campo de flores moradas y baila para avisar a sus compañeras.',
-  ['¿Qué recoge Zoe?','Néctar','Hojas','Agua'],['¿Qué hacen las abejas con el néctar?','Miel','Pan','Seda'],['¿Para qué baila Zoe?','Para avisar a sus compañeras','Para dormir','Porque hace frío']],
- ['Adivina, adivinanza','Soy redonda y a veces roja. También puedo ser verde o amarilla. Crezco en un árbol y por dentro soy blanca. Blancanieves me mordió en un cuento. Si me comes cada día, te cuido la salud. ¿Quién soy?',
-  ['¿Quién soy?','La manzana','La sandía','La cereza'],['¿Dónde crezco?','En un árbol','Debajo de la tierra','En el mar'],['¿De qué color soy por dentro?','Blanca','Azul','Negra']],
- ['La bici de Noa','Noa aprende a montar en bici. Su padre la sujeta por detrás. Noa pedalea y pedalea. «¡No me sueltes!», grita. Pero su padre ya la ha soltado hace un rato. ¡Noa va sola! Al final frena y se ríe.',
-  ['¿Qué aprende Noa?','A montar en bici','A patinar','A conducir'],['¿Quién la ayuda?','Su padre','Su abuela','Su vecino'],['¿Qué no sabía Noa?','Que ya iba sola','Que tenía una bici','Que hacía sol']],
- ['La gota viajera','Una gota de agua vive en el mar. El sol la calienta y sube al cielo. Allí se junta con otras gotas y forman una nube. Cuando la nube pesa mucho, llueve. La gota cae en un río, y el río la lleva otra vez al mar.',
-  ['¿Dónde vive la gota al principio?','En el mar','En una nube','En un vaso'],['¿Qué forman las gotas juntas?','Una nube','Una piedra','Un pez'],['¿Quién la lleva otra vez al mar?','El río','El viento','El sol']],
- ['El caracol cartero','Rino es un caracol cartero. Reparte las cartas muy despacio. La felicitación de Navidad del sapo llega en enero. El sapo no se enfada. «¡Qué bien!», dice. «¡Así celebro la Navidad dos veces!».',
-  ['¿En qué trabaja Rino?','Es cartero','Es médico','Es cocinero'],['¿Cuándo llega la felicitación?','En enero','En diciembre','En verano'],['¿Cómo está el sapo?','Contento','Enfadado','Triste']],
- ['Macedonia para todos','Para hacer macedonia necesitas dos plátanos, una manzana, un kiwi y el zumo de dos naranjas. Lava la fruta. Pide a un adulto que la corte. Mézclalo todo en un bol. Si la dejas en la nevera, estará más fresquita.',
-  ['¿Cuántos plátanos necesitas?','Dos','Uno','Cinco'],['¿Quién corta la fruta?','Un adulto','El gato','Nadie'],['¿Para qué la metes en la nevera?','Para que esté fresquita','Para que esté caliente','Para esconderla']],
- ['El espantapájaros','En el huerto hay un espantapájaros con un sombrero de paja. Su trabajo es asustar a los pájaros, pero él quiere tener amigos. Un día, un gorrión hace un nido en su sombrero. Desde entonces, el espantapájaros nunca está solo.',
-  ['¿De qué es el sombrero?','De paja','De lana','De papel'],['¿Qué quiere el espantapájaros?','Tener amigos','Tener zapatos','Irse a la playa'],['¿Dónde hace el nido el gorrión?','En el sombrero','En el árbol','En la valla']],
- ['Perros que ayudan','Algunos perros trabajan. Hay perros que guían a las personas que no pueden ver. Otros cuidan ovejas o buscan a gente perdida en la montaña. Antes de trabajar, van a una escuela especial. Cuando terminan, también les gusta jugar.',
-  ['¿Qué cuidan algunos perros?','Ovejas','Coches','Peces'],['¿Adónde van antes de trabajar?','A una escuela especial','A la playa','Al cine'],['¿Qué les gusta al terminar?','Jugar','Cocinar','Leer']],
- ['El mapa del tesoro','Leire encuentra un mapa en el desván. Hay una cruz roja junto a un árbol. Da diez pasos desde la puerta, gira a la derecha y cava. Encuentra una caja con fotos viejas. ¡Son de su abuela cuando era niña!',
-  ['¿Dónde encuentra el mapa?','En el desván','En la playa','En el cole'],['¿Cuántos pasos da?','Diez','Dos','Cien'],['¿Qué hay en la caja?','Fotos viejas','Monedas de oro','Juguetes']],
- ['La noche sin luz','Se ha ido la luz en casa. No hay tele ni ordenador. Papá enciende una linterna y hace sombras con las manos: un perro, un conejo, un pájaro. Hugo se ríe mucho. Cuando vuelve la luz, Hugo dice: «¡Apágala, por favor!».',
-  ['¿Qué ha pasado en casa?','Se ha ido la luz','Se ha roto la mesa','Ha llegado un perro'],['¿Qué hace papá con las manos?','Sombras','Un pastel','Música'],['¿Por qué quiere Hugo apagar la luz?','Porque se divertía','Porque tiene sueño','Porque está enfadado']],
- ['La reina que no sabía silbar','La reina Olga sabía montar a caballo y tocar el piano, pero no sabía silbar. Preguntó al panadero, al músico y al jardinero. Todos silbaban, pero nadie sabía explicarlo. Un pajarito le enseñó: «Pon la boca como si dieras un beso».',
-  ['¿Qué no sabía hacer la reina?','Silbar','Montar a caballo','Tocar el piano'],['¿Quién le enseñó?','Un pajarito','El panadero','El músico'],['¿Cómo hay que poner la boca?','Como si dieras un beso','Muy abierta','Cerrada']],
- ['El oso polar','El oso polar vive en el Ártico, donde hay mucho hielo. Su pelo parece blanco, pero su piel es negra. Es un gran nadador. Tiene una capa de grasa que le protege del frío. Las crías nacen en una cueva de nieve.',
-  ['¿Dónde vive el oso polar?','En el Ártico','En el desierto','En la selva'],['¿De qué color es su piel?','Negra','Blanca','Rosa'],['¿Dónde nacen las crías?','En una cueva de nieve','En un árbol','En el agua']],
- ['La cometa','Hace viento y Sofía vuela su cometa en la playa. La cometa tiene forma de dragón. De repente, el hilo se rompe y la cometa se va muy lejos. Una niña la encuentra y se la devuelve. Ahora las dos vuelan la cometa juntas.',
-  ['¿Qué forma tiene la cometa?','De dragón','De pez','De estrella'],['¿Qué se rompe?','El hilo','La cola','El zapato'],['¿Quién la encuentra?','Una niña','Un perro','Su madre']],
- ['La máquina de hacer deberes','Pepe inventa una máquina de hacer deberes. Mete su cuaderno y aprieta un botón. La máquina hace «¡pi, pi, pi!» y saca el cuaderno lleno de dibujos de patatas. «Mejor los hago yo», piensa Pepe, y tarda solo diez minutos.',
-  ['¿Qué inventa Pepe?','Una máquina de hacer deberes','Un coche volador','Un robot cocinero'],['¿De qué son los dibujos?','De patatas','De perros','De flores'],['¿Quién hace los deberes al final?','Pepe','La máquina','Su hermana']],
- ['La jirafa Rita','Rita es la jirafa más alta de la sabana. Come las hojas de las ramas más altas. Para beber tiene que abrir mucho las patas. Hoy un monito no puede bajar de un árbol. Rita acerca su cuello y el monito baja como por un tobogán.',
-  ['¿Qué come Rita?','Hojas','Peces','Carne'],['¿Quién no puede bajar?','Un monito','Un león','Un pájaro'],['¿Cómo baja el monito?','Por el cuello de Rita','Con una escalera','De un salto']],
- ['Las hormigas','Las hormigas viven juntas en un hormiguero. La reina pone los huevos y las obreras buscan comida. Una hormiga puede levantar cosas que pesan mucho más que ella. Para no perderse, dejan un olor en el camino y las demás lo siguen.',
-  ['¿Quién pone los huevos?','La reina','Las obreras','El rey'],['¿Quién busca comida?','Las obreras','La reina','Los pájaros'],['¿Para qué dejan un olor?','Para no perderse','Para asustar','Para jugar']],
- ['La maleta equivocada','En la estación, Marcos coge una maleta verde. En casa la abre y encuentra… ¡una peluca, una nariz roja y unos zapatos enormes! No es su maleta. Es la de un payaso. El payaso, mientras tanto, mira el pijama de Marcos y se ríe.',
-  ['¿De qué color es la maleta?','Verde','Roja','Negra'],['¿De quién es la maleta?','De un payaso','De Marcos','De un médico'],['¿Qué tiene el payaso?','La maleta de Marcos','Un tren','Un perro']],
- ['El faro','En una isla pequeña hay un faro muy alto. Cada noche se enciende su luz para avisar a los barcos. Adela cuida el faro. Una noche de niebla, la luz no funciona. Adela toca una campana sin parar, y todos los barcos llegan bien al puerto.',
-  ['¿Para qué sirve la luz del faro?','Para avisar a los barcos','Para leer','Para asustar a los peces'],['¿Quién cuida el faro?','Adela','Un marinero','Nadie'],['¿Qué hace cuando no hay luz?','Toca una campana','Se va a dormir','Enciende un fuego']],
- ['El museo','La clase de Irene visita un museo. Ven el esqueleto de un dinosaurio. Es tan alto como un edificio de tres pisos. La guía dice: «Está prohibido tocar los huesos». Irene los dibuja en su libreta. De mayor quiere buscar huesos de dinosaurio.',
-  ['¿Qué ven en el museo?','El esqueleto de un dinosaurio','Un cuadro','Un coche antiguo'],['¿Qué está prohibido?','Tocar los huesos','Dibujar','Hacer preguntas'],['¿Qué quiere hacer Irene de mayor?','Buscar huesos de dinosaurio','Conducir autobuses','Ser cantante']],
- ['La sopa de piedra','Un viajero llega a un pueblo con hambre. Pone una piedra en una olla con agua. «Hago sopa de piedra», dice. «Con una zanahoria estaría mejor». Un vecino trae una zanahoria. Otra trae patatas y otro, pollo. Al final, todo el pueblo cena sopa.',
-  ['¿Qué pone el viajero en la olla?','Una piedra','Un zapato','Un pez'],['¿Quién trae la comida?','Los vecinos','El rey','El viajero'],['¿Quién cena sopa?','Todo el pueblo','Solo el viajero','Nadie']],
- ['Dos amigas y un columpio','En el parque hay un solo columpio. Lía y Carla quieren subir a la vez. Primero discuten. Después tienen una idea: una se columpia y la otra empuja, y cuentan hasta veinte. Luego cambian. Así se divierten las dos.',
-  ['¿Cuántos columpios hay?','Uno','Dos','Veinte'],['¿Hasta qué número cuentan?','Hasta veinte','Hasta diez','Hasta cien'],['¿Cómo lo solucionan?','Por turnos','Se van a casa','Rompen el columpio']],
- ['Adiós, enero','Enero hace la maleta. Guarda la nieve, las uvas y el roscón. «Ya me voy», dice. Febrero espera en la puerta con un disfraz de carnaval. «¡Hasta el año que viene!», le dice. Enero sonríe: ha sido un mes estupendo.',
-  ['¿Qué guarda enero en la maleta?','La nieve, las uvas y el roscón','Un bañador','Libros y lápices'],['¿Quién espera en la puerta?','Febrero','Diciembre','Verano'],['¿Qué lleva febrero?','Un disfraz','Un paraguas','Un regalo']],
+if (typeof module !== 'undefined') module.exports = { PROBLEMS, CLOZE, GAPS, BASIC };
+
+/* Castellano que acompaña a todo lo que está en inglés. */
+const ES_BASIC = {
+  one:'el uno',two:'el dos',three:'el tres',four:'el cuatro',five:'el cinco',six:'el seis',seven:'el siete',eight:'el ocho',
+  red:'rojo',blue:'azul',green:'verde',yellow:'amarillo',black:'negro',white:'blanco',brown:'marrón',purple:'morado','orange🟠':'naranja',
+  cat:'un gato',dog:'un perro',fish:'un pez',bird:'un pájaro',sun:'el sol',moon:'la luna',star:'una estrella',cloud:'una nube',ball:'una pelota',car:'un coche',doll:'una muñeca',bike:'una bici',
+  milk:'leche',bread:'pan',egg:'un huevo',cheese:'queso',bed:'una cama',door:'una puerta',key:'una llave',chair:'una silla',book:'un libro',pencil:'un lápiz',bag:'una mochila',ruler:'una regla',
+  crab:'un cangrejo',boat:'un barco',shell:'una concha',tree:'un árbol',bee:'una abeja',flower:'una flor',leaf:'una hoja',apple:'una manzana',banana:'un plátano',orange:'una naranja',pear:'una pera',
+  bus:'un autobús',train:'un tren',plane:'un avión',cake:'una tarta',pizza:'una pizza',sweet:'un caramelo',heart:'un corazón',square:'un cuadrado',circle:'un círculo',cow:'una vaca',pig:'un cerdo',horse:'un caballo',hen:'una gallina',
+  hat:'un sombrero',owl:'un búho',king:'un rey',crown:'una corona',castle:'un castillo',dragon:'un dragón',coat:'un abrigo',dress:'un vestido',shoe:'un zapato',
+  happy:'~contento',sad:'~triste',angry:'~enfadado',sleepy:'~adormilado',hand:'una mano',nose:'una nariz',ear:'una oreja',eye:'un ojo',lion:'un león',monkey:'un mono',tiger:'un tigre',elephant:'un elefante',
+  ant:'una hormiga',snail:'un caracol',frog:'una rana',map:'un mapa',whale:'una ballena',duck:'un pato',carrot:'una zanahoria',tomato:'un tomate',potato:'una patata',lemon:'un limón',
+  baby:'un bebé',girl:'una niña',boy:'un niño',family:'una familia',balloon:'un globo',present:'un regalo',
+};
+const ES_THEME = ['Números','Colores','Mascotas','El cielo','Regalos','Comida','Mi casa','El cole','El mar','El jardín','Fruta','En marcha','Más colores','Más números','¡Qué rico!','Formas y signos','La granja','En la playa','La noche','Cuentos','Ropa','Sentimientos','Mi cuerpo','Animales salvajes','Animalitos','Viajes','Más animales','Repaso de colores','Frutas y verduras','Mi familia','Fiesta'];
+const ES_COL = { red:'rojo',orange:'naranja',yellow:'amarillo',green:'verde','light blue':'azul claro',blue:'azul',purple:'morado',pink:'rosa',brown:'marrón',black:'negro',grey:'gris',white:'blanco',
+  turquoise:'turquesa','light green':'verde claro','dark green':'verde oscuro','dark blue':'azul oscuro',lilac:'lila',peach:'melocotón',tan:'marrón claro',gold:'dorado' };
+const ES_SHAPE = { circle:'círculo',triangle:'triángulo',square:'cuadrado',rectangle:'rectángulo',hexagon:'hexágono' };
+/* título del dibujo | las tres cosas que hay que pintar, en el mismo orden que DRAWINGS[].do */
+const ES_DRAW = [
+ 'Feliz Año Nuevo|el gorro de fiesta|el reloj|los globos','Muñeco de nieve|el sombrero|la bufanda|la nariz','La gata Luna|la gata|el collar|la bola de lana','Cohete|el cohete|la ventana|el fuego','Corona real|la corona|los rubíes|el cojín','Roscón|el roscón|las cerezas|el plato','Casita|el tejado|la puerta|el sol','Mochila|la mochila|el bolsillo|el lápiz','El pez Rayas|el pez|las rayas|el mar','Mariposa|las alas grandes|las alas pequeñas|el cuerpo','Manzano|las manzanas|las hojas|el tronco','Coche amarillo|el coche|las ruedas|las luces','Día de lluvia|el paraguas|las botas|el charco','Tortuga|el caparazón|la tortuga|las flores','Magdalena|la crema|la cereza|el papel','Girasol|los pétalos|el centro de la flor|la maceta','La perra Trufa|la perra|el lazo|el hueso','Barco de papel|el barco|la bandera|la rana','El búho Bruno|el búho|las gafas|la luna','Castillo|las torres|los tejados|las banderas','Pingüino|el pingüino|el pico|el gorro','Globo aerostático|las franjas de los lados|la franja del medio|la cesta','Robot|la cabeza|el cuerpo|los botones','Elefante|el elefante|la manta|el agua','Mariquita|las alas|los puntos|la hoja','Tren|la locomotora|el vagón|las ruedas','Ballena azul|la ballena|los pececitos|el sol','Dinosaurio|el dinosaurio|las púas|el huevo','Conejo|la zanahoria|las hojas de la zanahoria|los pantalones','Arcoíris de la paz|la primera franja|la segunda franja|los corazones','¡Lo has conseguido!|la copa|la estrella grande|las cintas',
+].map(s => s.split('|'));
+
+/* Dos preguntas más para cada lectura: pregunta|correcta|otra|otra */
+const READING_MORE = [
+ ['¿Qué suena?|El reloj|El teléfono|La puerta','¿Cómo come Leo las uvas?|Muy rápido|Muy despacio|Con cuchara'],
+ ['¿Cómo está el día?|Con mucha nieve|Con mucho sol|Con mucha lluvia','¿Qué le ponen al muñeco además del sombrero?|Una bufanda|Unas botas|Unas gafas'],
+ ['¿Dónde le gusta dormir a Luna?|En el sofá|En la cama|En el jardín','¿Qué hace Luna cuando tiene hambre?|Dice «miau»|Se esconde|Rompe la pelota'],
+ ['¿Qué es Nora en su sueño?|Astronauta|Maestra|Pirata','¿Dónde se despierta Nora?|En su cama|En la Luna|En el cohete'],
+ ['¿Desde dónde saludan los Reyes?|Desde sus carrozas|Desde un barco|Desde una ventana','¿Cómo están las calles?|Llenas de gente|Vacías|Llenas de nieve'],
+ ['¿Qué día es?|El seis de enero|El uno de enero|El seis de mayo','¿Qué forma tiene el roscón?|Redonda|Cuadrada|De estrella'],
+ ['¿Cómo se llama el ratón?|Tino|Tito|Nino','¿A quién saluda cada mañana?|A los pájaros|A los osos|A los niños'],
+ ['¿Dónde ve Sara a Inés?|En la puerta del cole|En su casa|En el autobús','¿Qué se dan las dos amigas?|Un abrazo|Un regalo|Un bocadillo'],
+ ['¿Dónde vive Rayas?|En el mar|En un río|En una pecera','¿Debajo de qué está el cangrejo?|De una piedra|De un barco|De una planta'],
+ ['¿Dónde descansa la oruga?|En la crisálida|En una flor|En el huevo','¿Cuántas alas tiene al salir?|Dos|Ninguna|Diez'],
+ ['¿Dónde está el manzano?|En el huerto|En la playa|En el cole','¿Dónde ponen las manzanas?|En una cesta|En una mochila|En un cubo'],
+ ['¿De quién es el coche?|De mi tía|De mi abuelo|De mi vecino','¿Qué toca la tía para arreglarlo?|Un cable|Una rueda|Una puerta'],
+ ['¿Qué hay en la calle?|Charcos enormes|Mucha nieve|Muchas flores','¿Qué hace Dani en los charcos?|Salta|Nada|Duerme'],
+ ['¿Quién propone la carrera?|La tortuga|La liebre|El caracol','¿Qué hace la tortuga mientras la liebre duerme?|Sigue andando|Se duerme también|Se va a casa'],
+ ['¿De qué sabor son las magdalenas?|De limón|De fresa|De chocolate','¿Qué hacemos justo antes de merendar?|Dejarlas enfriar|Mezclar los huevos|Lavar el horno'],
+ ['¿Dónde pone Carmen la maceta?|Al sol|En el armario|Debajo de la cama','¿Cómo se siente al ver la hojita?|Muy contenta|Triste|Enfadada'],
+ ['¿Adónde lleva la gente a sus mascotas?|A la plaza|Al colegio|A la playa','¿De qué color es el lazo de Trufa?|Azul|Rojo|Verde'],
+ ['¿Dónde pone Iván el barco?|En el río|En la bañera|En el mar','¿Debajo de qué pasa el barco?|De un puente|De un árbol|De una casa'],
+ ['¿A quién pregunta Bruno?|A la ardilla|Al ratón|A la luna','¿Qué hace la ardilla?|Se ríe mucho|Llora|Se duerme'],
+ ['¿Cómo se llama la princesa?|Alba|Ana|Olga','¿Qué pasó cuando el dragón estornudó?|Volvió su fuego|Se rompió el castillo|Se quedó dormido'],
+ ['¿Para qué usan las alas?|Para nadar|Para volar|Para comer','¿Cómo son los lugares donde viven muchos?|Fríos|Calurosos|Oscuros'],
+ ['¿Cómo está pintado el globo?|De rayas de colores|De negro|De lunares blancos','¿Qué hace Mateo cuando tiene miedo?|Aprieta la mano de su madre|Grita|Cierra la puerta'],
+ ['¿Qué ordena Tuerca?|Los juguetes|Los libros|Las camas','¿Quién descubre lo que le pasa?|La abuela|El padre|El perro'],
+ ['¿Con qué se ducha el elefante?|Con la trompa|Con las orejas|Con la cola','¿Cómo son sus orejas?|Enormes|Pequeñas|Rojas'],
+ ['¿Quién llegó un día?|Un pájaro hambriento|Un niño|Una rana','¿Por qué el pájaro no vio a Lina?|Porque no tenía puntos|Porque era de noche|Porque estaba en casa'],
+ ['¿Con quién viaja Clara?|Con su padre|Con su abuela|Con su prima','¿Qué merienda Clara?|Un bocadillo de queso|Una manzana|Unas galletas'],
+ ['¿Dónde vive la ballena?|En el mar|En un lago|En la playa','¿Qué beben sus crías?|Leche|Zumo|Agua dulce'],
+ ['¿Dónde encuentra Bea el huevo?|En el bosque|En la cocina|En la playa','¿De qué color es el dinosaurio?|Verde|Azul|Rojo'],
+ ['¿Quién encuentra la zanahoria?|Un conejo|Un erizo|Un ratón','¿Cómo consiguen sacarla?|Tirando los tres a la vez|Con una pala|Con agua'],
+ ['¿Qué día es el día de la Paz?|El treinta de enero|El seis de enero|El uno de mayo','¿Qué hace Álex al final?|Sonríe|Llora|Se va'],
+ ['¿Qué pone en la copa?|Campeona lectora|Feliz cumpleaños|La mejor cocinera','¿Dónde pone Vera la copa?|En su estantería|En la mochila|En el jardín'],
 ];
-if (typeof module !== 'undefined') module.exports = { PROBLEMS, CLOZE, GAPS, BASIC, READING2 };
 
 // Each drawing: 800x600. Regions (P C E R G) can be coloured; L and D are ink only.
 const f1 = n => Math.round(n * 10) / 10;
@@ -683,6 +690,90 @@ const drawingSVG = (i, fills = {}, white) => {
 const regionsOf = i => DRAWINGS[i].art.filter(o => !o.ink).map(o => o.n);
 if (typeof module !== 'undefined') module.exports = { DRAWINGS, drawingSVG, regionsOf };
 
+// 50 drawings for the colouring centre. Same 800x600 format as drawings.js, no names needed.
+const FREE = (() => {
+  const p = d => P('', d), c = (x, y, r) => C('', x, y, r), e = (x, y, a, b, t) => E('', x, y, a, b, t), r = (x, y, w, h, q) => R('', x, y, w, h, q), g = s => G('', s), st = (x, y, q, k, n) => G('', starPts(x, y, q, k, n));
+  const h = (x, y, s) => heart('', x, y, s), cl = (x, y, s) => cloud('', x, y, s), bg = r(-10, -10, 820, 620);
+  const land = y => p(`M-10 ${y} Q200 ${y - 40} 400 ${y} T810 ${y} V610 H-10Z`), floor = y => r(-10, y, 820, 620 - y), sea = y => p(`M-10 ${y}${Array.from({ length: 8 }, (_, i) => ` Q${i * 110 + 45} ${y - 34} ${(i + 1) * 110 - 10} ${y}`).join('')} V610 H-10Z`);
+  const W = (t, ...o) => o.flat(9).map(q => q.ink ? { ink: `<g transform="${t}">${q.ink}</g>` } : { ...q, a: / transform="/.test(q.a) ? q.a.replace(' transform="', ` transform="${t} `) : `${q.a} transform="${t}"` });
+  const T = (x, y, s, ...o) => W(`translate(${x} ${y}) scale(${s})`, ...o), mir = (...o) => W('translate(800 0) scale(-1 1)', ...o);
+  const both = (...o) => [...o.flat(9), ...mir(...o)];
+  const eyes = (x, y, dx = 40, q = 13) => [D(x - dx, y, q), D(x + dx, y, q)];
+  const kaw = (x, y, s = 1) => [...eyes(x, y, 36 * s, 10 * s), c(x - 66 * s, y + 20 * s, 13 * s), c(x + 66 * s, y + 20 * s, 13 * s), L(`M${x - 16 * s} ${y + 14 * s} Q${x} ${y + 34 * s} ${x + 16 * s} ${y + 14 * s}`)];
+  const fl = (x, y, s = 1, n = 5) => [...around('', x, y, 24 * s, n, (a, b) => c(a, b, 17 * s)), c(x, y, 14 * s)];
+  const tulip = (x, y) => [L(`M${x} ${y} V${y + 90}`), p(`M${x} ${y + 80} Q${x + 40} ${y + 60} ${x + 40} ${y + 20} Q${x} ${y + 40} ${x} ${y + 80}Z`), p(`M${x - 28} ${y - 35} L${x - 12} ${y - 15} L${x} ${y - 42} L${x + 12} ${y - 15} L${x + 28} ${y - 35} Q${x + 34} ${y + 12} ${x} ${y + 12} Q${x - 34} ${y + 12} ${x - 28} ${y - 35}Z`)];
+  const sun = (x, y, q = 50) => [...around('', x, y, q + 22, 10, (a, b, t) => L(`M${a} ${b} l${f1(20 * Math.cos(t * Math.PI / 180))} ${f1(20 * Math.sin(t * Math.PI / 180))}`)), c(x, y, q)];
+  const bub = l => l.map(([x, y, q]) => c(x, y, q));
+  const duck = [p('M100 230 Q60 180 40 150 Q120 170 170 165 Q250 170 255 120 A75 75 0 1 1 390 130 Q400 170 380 210 Q370 320 230 320 Q120 320 100 230Z'), p('M388 100 Q450 95 462 120 Q440 145 392 138Z'), p('M150 220 Q230 190 290 225 Q270 285 210 285 Q160 280 150 220Z'), D(345, 95, 11), L('M175 245 Q210 262 245 245', 5)];
+  const petal = (cx, cy, rad, n, a, b, off = 0) => around('', cx, cy, rad, n, (x, y, t) => e(x, y, a, b, f1(t)), off);
+  const ring = (rad, n, fn, off) => around('', 400, 300, rad, n, fn, off);
+  const win = (x, y, w = 60, q = 60) => r(x, y, w, q, 8);
+  const wheel = (x, y, q) => [c(x, y, q), c(x, y, q * .5)];
+  const legs8 = [p('M330 370 Q300 520 210 520 Q150 515 160 460 Q195 480 215 465 Q260 440 270 350Z'), p('M370 390 Q370 560 290 575 Q240 575 245 530 Q290 535 305 490 Q320 440 320 380Z'), p('M280 350 Q240 430 150 420 Q90 405 105 345 Q140 380 175 365 Q225 340 250 300Z')];
+  const A = (cat, en, es, ...art) => ({ cat, title: en, es, art: art.flat(9) });
+  return [
+  /* animals */
+  A('animals', 'Lion', 'León', bg, land(480), petal(400, 285, 175, 14, 66, 46), c(400, 285, 158), both(c(262, 175, 38), c(262, 175, 19)), c(400, 285, 150), both(e(357, 330, 46, 38)), p('M372 292 H428 L400 322Z'), L('M400 322 V342 M400 342 Q380 368 355 352 M400 342 Q420 368 445 352'), eyes(400, 245, 55, 15), both(L('M330 325 L255 312 M330 340 L258 350', 4)), fl(90, 500), fl(710, 500), fl(90, 90, .8), fl(710, 90, .8)),
+  A('animals', 'Bear and honey', 'Oso con miel', bg, land(500), both(c(300, 125, 46), c(300, 125, 24)), e(400, 450, 165, 130), c(400, 215, 125), e(400, 255, 60, 46), p('M378 232 H422 L400 256Z'), L('M400 256 V270 M380 270 Q400 290 420 270'), eyes(400, 190, 50), both(e(300, 560, 70, 34), e(300, 560, 36, 17)), p('M330 400 H470 Q500 460 470 540 H330 Q300 460 330 400Z'), r(318, 378, 164, 34, 14), p('M345 412 Q350 450 368 446 Q385 440 385 420 Q395 470 415 462 Q428 450 428 412Z'), h(400, 500, 24), both(e(312, 455, 52, 28, 25)), T(600, 60, .5, e(80, 80, 70, 48), e(60, 20, 26, 40, -20), e(100, 20, 26, 40, 20), L('M60 36 V124 M95 36 V124', 12), D(130, 72, 8)), T(120, 160, .5, e(80, 80, 70, 48), e(60, 20, 26, 40, -20), e(100, 20, 26, 40, 20), L('M60 36 V124 M95 36 V124', 12), D(130, 72, 8))),
+  A('animals', 'Fox', 'Zorro', bg, land(490), p('M490 550 Q690 560 690 390 Q690 300 620 250 Q630 350 560 390 Q490 430 490 550Z'), p('M620 250 Q690 300 690 385 Q655 350 612 348 Q628 300 620 250Z'), p('M310 320 Q250 540 300 565 H500 Q550 540 490 320Z'), p('M345 330 Q340 470 400 500 Q460 470 455 330Z'), both(e(335, 560, 48, 24)), p('M400 355 Q240 310 255 175 L238 50 L335 115 Q400 95 465 115 L562 50 L545 175 Q560 310 400 355Z'), both(p('M262 90 L265 150 L312 122Z'), p('M400 352 Q262 318 256 215 Q340 220 400 300Z')), eyes(400, 210, 58, 14), e(400, 335, 26, 18), tulip(110, 420), tulip(180, 450), cl(130, 110, .8), cl(690, 110, .7)),
+  A('animals', 'Panda', 'Panda', bg, floor(520), both(c(290, 100, 48)), e(400, 440, 160, 125), c(400, 215, 145), both(e(340, 205, 36, 46, 25)), both(c(346, 205, 17), D(348, 206, 9)), e(400, 262, 24, 16), L('M400 278 V292 M378 290 Q400 312 422 290'), e(400, 460, 90, 85), both(e(290, 550, 66, 36), e(290, 550, 34, 18)), r(560, 90, 34, 430, 8), L('M560 190 H594 M560 300 H594 M560 410 H594'), p('M594 190 Q660 130 720 160 Q680 220 594 200Z'), p('M594 300 Q670 260 730 300 Q670 350 594 312Z'), e(530, 400, 76, 32, -18), e(275, 410, 74, 32, 40), r(70, 60, 30, 460, 8), L('M70 180 H100 M70 330 H100'), p('M100 180 Q160 130 210 160 Q170 210 100 192Z')),
+  A('animals', 'Giraffe', 'Jirafa', bg, land(520), p('M320 610 Q350 420 335 290 H465 Q450 420 480 610Z'), both(L('M362 130 V75', 14), c(362, 62, 20)), both(p('M310 165 Q230 120 200 165 Q240 215 315 205Z')), p('M300 170 Q310 105 400 105 Q490 105 500 170 Q500 240 465 290 Q450 350 400 350 Q350 350 335 290 Q300 240 300 170Z'), p('M335 290 Q400 250 465 290 Q450 350 400 350 Q350 350 335 290Z'), eyes(400, 190, 56, 15), D(380, 295, 6), D(420, 295, 6), L('M375 320 Q400 338 425 320'), p('M365 385 L420 375 L430 420 L385 440Z'), p('M345 455 L385 460 L375 510 L338 505Z'), p('M415 455 L452 440 L460 500 L425 510Z'), p('M365 535 L420 530 L425 590 L360 590Z'), p('M385 125 L420 125 L415 155 L390 158Z'), ...[[90, 150], [180, 80], [60, 60], [620, 90], [720, 150], [700, 50]].map(([x, y]) => p(`M${x - 55} ${y} Q${x} ${y - 55} ${x + 55} ${y} Q${x} ${y + 55} ${x - 55} ${y}Z`)), tulip(120, 440), tulip(680, 440)),
+  A('animals', 'Frog', 'Rana', bg, sea(400), e(400, 505, 320, 72), L('M400 505 L560 460 M400 505 L240 460 M400 505 L250 555 M400 505 L560 555', 4), both(e(268, 440, 78, 54, 20)), e(400, 400, 145, 110), e(400, 420, 88, 78), both(c(315, 165, 52), c(315, 165, 32), D(318, 168, 17)), e(400, 260, 150, 98), L('M300 270 Q400 350 500 270'), D(385, 235, 5), D(415, 235, 5), both(c(292, 262, 16)), both(p('M330 470 Q300 520 250 515 Q270 535 300 530 Q310 548 335 535 Q365 535 365 480Z')), T(560, 400, 1, fl(80, 60, 1.2, 7)), both(L('M90 400 V230', 9), r(74, 170, 32, 90, 16))),
+  A('animals', 'Duck family', 'Familia de patos', bg, sun(680, 100), cl(150, 90, .9), T(90, 110, 1.05, duck), T(505, 300, .42, duck), T(30, 335, .36, duck), sea(430), T(300, 470, .6, p('M20 90 Q110 30 200 90 L260 50 V140 L200 100 Q110 160 20 90Z'), D(70, 82, 9))),
+  A('animals', 'Pig', 'Cerdo', bg, land(450), e(400, 555, 330, 40), p('M560 400 q50 -40 40 -70 q-20 -20 -35 5 q0 25 40 20', ), e(400, 430, 190, 120), both(r(270, 490, 66, 80, 14)), both(p('M285 150 Q240 50 330 70 Q370 90 370 130Z')), c(400, 250, 150), e(400, 285, 66, 46), both(e(378, 285, 13, 18)), eyes(400, 210, 60, 14), L('M360 350 Q400 380 440 350'), both(c(290, 280, 22)), fl(100, 420), fl(700, 420), cl(120, 100, .8), cl(690, 100, .8)),
+  A('animals', 'Cow', 'Vaca', bg, land(470), both(p('M320 120 Q270 90 280 30 Q330 50 360 105Z'), p('M285 170 Q170 110 140 190 Q200 250 295 220Z'), p('M270 180 Q205 150 175 190 Q220 220 280 205Z')), p('M260 610 Q260 440 400 440 Q540 440 540 610Z'), p('M290 160 Q300 90 400 90 Q500 90 510 160 L490 330 Q400 400 310 330Z'), p('M430 95 Q505 100 510 165 L500 250 Q440 240 430 170Z'), e(400, 340, 128, 78), both(e(355, 325, 15, 20)), L('M350 370 Q400 398 450 370'), eyes(400, 215, 55, 15), p('M280 440 Q400 490 520 440 L512 470 Q400 520 288 470Z'), p('M370 495 H430 L445 560 H355Z'), c(400, 565, 12), L('M440 378 L540 400'), fl(565, 405, .9), fl(90, 520), fl(700, 520), cl(120, 80, .8), sun(700, 80, 40)),
+  A('animals', 'Octopus', 'Pulpo', bg, p('M-10 540 Q200 500 400 540 T810 530 V610 H-10Z'), both(legs8), p('M235 320 Q190 60 400 60 Q610 60 565 320 Q540 410 400 410 Q260 410 235 320Z'), both(c(340, 220, 42), c(346, 224, 24), D(348, 226, 13)), L('M350 300 Q400 350 450 300'), both(c(270, 280, 20)), c(330, 110, 20), c(400, 95, 14), c(460, 120, 22), both(c(190, 495, 11), c(270, 552, 11), c(130, 392, 10)), bub([[90, 120, 26], [140, 60, 16], [700, 90, 28], [660, 170, 14], [735, 190, 18]]), p('M700 560 Q660 480 705 420 Q740 480 730 560Z'), p('M60 570 Q30 490 70 450 Q105 500 90 570Z')),
+  A('animals', 'Crab', 'Cangrejo', bg, sun(400, 85, 38), floor(400), both(L('M250 400 L150 440 L130 500 M260 440 L180 490 L170 550 M290 465 L230 525 L230 580', 14)), both(p('M250 330 Q170 330 150 250 L185 235 Q200 290 270 295Z'), p('M165 250 Q80 240 80 150 Q90 90 150 90 L150 160 L215 105 Q250 160 220 215 Q200 250 165 250Z')), both(L('M345 270 V215', 10), c(345, 195, 32), D(347, 197, 14)), e(400, 370, 190, 115), L('M340 395 Q400 440 460 395'), both(c(285, 380, 20)), c(330, 310, 13), c(400, 295, 16), c(470, 310, 13), st(690, 520, 45), T(345, 500, .8, p('M20 100 Q0 20 70 20 Q140 20 120 100Z'), L('M70 22 V98 M40 28 L50 98 M100 28 L90 98', 4))),
+  A('animals', 'Bee', 'Abeja', bg, land(510), p('M380 210 Q300 40 210 80 Q170 150 340 250Z'), p('M430 200 Q440 20 540 50 Q590 120 470 240Z'), p('M585 330 L650 345 L585 365Z'), e(420, 330, 180, 120), p('M400 211 Q440 330 400 449 L455 448 Q495 330 455 212Z'), p('M500 222 Q535 330 500 438 L545 418 Q575 330 545 242Z'), c(260, 310, 98), L('M225 218 Q200 150 160 150 M290 215 Q300 150 270 130'), D(158, 150, 12), D(268, 128, 12), kaw(250, 300, .9), tulip(90, 440), tulip(170, 470), fl(620, 500, 1.3, 6), fl(720, 470, 1, 6), L('M660 340 Q740 330 740 260 Q720 220 690 250 Q690 290 740 290', 4), cl(680, 90, .8)),
+  A('animals', 'Snail', 'Caracol', bg, land(490), p('M160 530 Q90 520 110 430 Q120 380 90 330 Q95 270 150 275 Q215 285 215 370 Q220 450 300 460 H600 Q690 470 720 530Z'), L('M120 285 L95 205 M165 280 L180 200'), c(92, 192, 17), c(182, 186, 17), D(130, 330, 10), L('M105 365 Q128 385 150 368'), c(440, 320, 175), c(450, 330, 128), c(440, 340, 84), c(448, 334, 44), ...around('', 440, 320, 152, 12, (x, y) => c(x, y, 13)), tulip(740, 410), fl(60, 550), cl(180, 90, .9), sun(710, 90, 45)),
+  A('animals', 'Hedgehog', 'Erizo', bg, land(480), g(starPts(430, 330, 235, .84, 26)), g(starPts(450, 330, 165, .82, 20)), p('M330 210 Q220 210 190 330 L120 380 Q110 420 160 430 Q220 500 330 500 Q400 480 380 350 Q380 230 330 210Z'), e(120, 385, 24, 20), D(245, 320, 15), L('M175 420 Q205 440 235 418'), c(300, 395, 20), c(345, 250, 34), c(345, 250, 17), both(e(330, 535, 50, 22)), T(470, 40, 1, c(0, 50, 42), L('M0 10 q5 -20 20 -24'), p('M8 -2 Q50 -40 70 -10 Q40 15 8 -2Z')), p('M620 560 Q640 490 710 500 Q700 570 620 560Z'), p('M60 540 Q60 480 120 480 Q130 540 60 540Z')),
+  A('animals', 'Koala', 'Koala', bg, p('M560 -10 Q540 300 580 610 H690 Q650 300 680 -10Z'), p('M-10 470 Q300 430 590 480 V530 Q300 485 -10 520Z'), e(370, 390, 135, 125), e(370, 410, 80, 85), both([]), c(225, 170, 72), c(225, 170, 42), c(515, 170, 72), c(515, 170, 42), e(370, 220, 145, 120), e(370, 245, 34, 48), eyes(370, 205, 68, 14), L('M340 305 Q370 325 400 305'), c(270, 260, 18), c(470, 260, 18), e(270, 500, 58, 32), e(460, 500, 58, 32), e(530, 370, 80, 32, -15), e(250, 400, 34, 70, 25), p('M675 180 Q740 120 790 150 Q760 220 672 205Z'), p('M60 465 Q30 390 80 350 Q120 400 90 462Z')),
+  /* fantasy */
+  A('magic', 'Unicorn', 'Unicornio', bg, land(530), p('M560 610 Q600 420 480 330 L300 340 Q330 480 300 610Z'), p('M330 85 Q480 60 560 190 Q640 330 600 480 Q590 540 540 560 Q560 460 520 400 Q470 340 480 260Z'), p('M420 80 Q540 120 540 260 Q560 380 520 400 Q470 340 480 260Z'), p('M330 110 Q450 80 490 200 Q520 330 420 370 Q370 380 330 350 Q300 390 230 400 Q150 400 150 340 Q150 300 210 280 Q250 230 270 180 Q290 130 330 110Z'), p('M150 340 Q150 300 210 280 Q260 310 250 398 Q150 405 150 340Z'), g('300,140 235,10 350,105'), L('M262 60 L305 45 M275 95 L330 75', 4), p('M385 105 L430 30 L455 125Z'), p('M330 110 Q380 60 420 100 Q400 170 350 200 Q360 140 330 110Z'), D(315, 215, 16), L('M290 195 L275 185 M300 188 L292 174', 4), D(185, 325, 7), L('M175 365 Q205 380 228 362'), c(300, 285, 20), st(90, 120, 38), st(160, 210, 24), st(690, 100, 40), h(700, 260, 28), h(90, 470, 28), cl(690, 440, .8)),
+  A('magic', 'Baby dragon', 'Dragón bebé', bg, land(500), p('M520 480 Q700 500 690 370 L725 385 L700 310 L650 365 L675 370 Q670 430 530 410Z'), both(p('M290 330 Q160 200 90 260 Q130 290 120 340 Q170 330 180 380 Q230 370 280 410Z')), e(400, 430, 140, 125), e(400, 450, 86, 98), L('M325 410 H475 M316 450 H484 M325 490 H475', 4), both(e(310, 550, 62, 30)), both(p('M330 100 Q290 60 310 20 Q360 40 370 90Z')), g('375,85 400,30 425,85'), c(400, 210, 130), e(400, 265, 92, 58), D(375, 245, 7), D(425, 245, 7), L('M350 280 Q400 315 450 280'), both(c(345, 175, 30), D(350, 178, 15)), both(e(300, 400, 26, 56, 35)), c(300, 225, 16), c(500, 225, 16), st(90, 110, 34), st(700, 100, 40), c(640, 200, 14), cl(200, 110, .5)),
+  A('magic', 'Mermaid', 'Sirena', bg, p('M-10 550 Q200 510 400 550 T810 540 V610 H-10Z'), p('M280 130 Q290 30 400 30 Q510 30 520 130 Q560 260 530 370 Q400 420 270 370 Q240 260 280 130Z'), p('M335 370 Q330 480 420 510 Q520 530 560 470 Q500 480 480 440 Q460 400 465 370Z'), p('M545 480 Q560 400 650 380 Q640 430 655 450 Q700 450 720 500 Q640 540 545 480Z'), p('M340 280 Q330 340 335 380 Q400 410 465 380 Q470 340 460 280Z'), both(e(300, 330, 20, 62, 30)), r(378, 215, 44, 60, 10), p('M342 290 Q370 260 400 295 Q430 260 458 290 Q460 335 425 335 Q405 330 400 315 Q395 330 375 335 Q340 335 342 290Z'), c(400, 150, 88), p('M312 150 Q320 60 400 62 Q480 60 488 150 Q450 130 430 95 Q390 140 312 150Z'), eyes(400, 162, 34, 10), L('M380 195 Q400 212 420 195'), both(c(345, 188, 13)), st(478, 85, 30), ...[[370, 420], [420, 430], [395, 460], [450, 470]].map(([x, y]) => L(`M${x - 18} ${y} q18 22 36 0`, 4)), T(50, 180, .6, p('M20 90 Q110 30 200 90 L260 50 V140 L200 100 Q110 160 20 90Z'), D(70, 82, 9)), bub([[620, 90, 24], [670, 160, 16], [130, 90, 20], [600, 220, 14]]), p('M80 570 Q30 480 90 400 Q140 480 110 570Z'), p('M160 575 Q130 510 170 460 Q205 520 190 575Z'), st(690, 565, 34)),
+  A('magic', 'Fairy', 'Hada', bg, land(530), both(p('M380 280 Q230 90 130 140 Q90 230 370 330Z'), p('M375 330 Q230 310 190 390 Q230 470 385 370Z'), c(200, 205, 24), c(255, 385, 18)), L('M375 500 V560 M425 500 V560', 14), both(e(362, 568, 32, 16)), p('M400 270 Q340 280 350 350 L260 470 Q300 510 330 485 Q365 520 400 490 Q435 520 470 485 Q500 510 540 470 L450 350 Q460 280 400 270Z'), r(352, 340, 96, 22, 8), p('M310 170 Q300 60 400 60 Q500 60 490 170 Q500 250 460 260 H340 Q300 250 310 170Z'), c(400, 45, 34), c(400, 175, 78), p('M322 170 Q330 95 400 97 Q470 95 478 170 Q440 150 400 115 Q370 150 322 170Z'), eyes(400, 185, 30, 9), L('M382 213 Q400 228 418 213'), both(c(352, 210, 12)), L('M455 320 L570 260 M345 320 L280 370', 12), L('M570 260 L620 190', 7), st(635, 170, 40), st(700, 270, 18), st(720, 90, 22), st(560, 60, 18), fl(90, 500), fl(170, 550, .9), fl(690, 510), T(90, 40, 1, c(20, 20, 14))),
+  A('magic', 'Princess', 'Princesa', bg, floor(530), p('M300 160 Q290 60 400 60 Q510 60 500 160 Q540 280 500 340 H300 Q260 280 300 160Z'), p('M345 330 Q200 480 170 570 Q400 620 630 570 Q600 480 455 330Z'), p('M345 330 Q270 480 270 585 Q400 605 530 585 Q530 480 455 330 Q400 360 345 330Z'), L('M180 545 Q225 520 272 545 M528 545 Q575 520 620 545'), h(400, 470, 28), h(330, 530, 18), h(470, 530, 18), p('M350 260 Q400 285 450 260 L458 340 Q400 370 342 340Z'), both(e(325, 285, 36, 26), L('M305 305 Q270 350 300 390', 13)), r(382, 230, 36, 40, 8), c(400, 165, 84), p('M316 165 Q315 85 400 85 Q485 85 484 165 Q440 150 400 110 Q360 150 316 165Z'), g('335,85 325,20 368,52 400,5 432,52 475,20 465,85'), c(400, 60, 10), eyes(400, 178, 32, 10), L('M380 208 Q400 225 420 208'), both(c(345, 202, 13)), both(st(110, 100, 34), st(200, 190, 20), h(90, 280, 26)), both(fl(90, 480, 1))),
+  A('magic', 'Friendly monster', 'Monstruo simpático', bg, floor(510), both(p('M320 120 Q250 90 260 20 Q330 40 360 100Z')), both(L('M225 330 Q130 330 110 230', 26), c(108, 205, 34)), p('M210 540 Q170 90 400 90 Q630 90 590 540 Q560 570 530 540 Q500 575 465 545 Q430 580 400 545 Q370 580 335 545 Q300 575 270 540 Q240 570 210 540Z'), c(400, 215, 78), c(400, 220, 45), D(404, 222, 24), p('M290 340 Q400 330 510 340 Q500 450 400 450 Q300 450 290 340Z'), g('320,339 345,380 370,337'), g('430,337 455,380 480,339'), p('M340 432 Q400 380 460 432 Q400 462 340 432Z'), c(270, 260, 18), c(540, 270, 22), c(265, 460, 20), c(530, 480, 16), c(300, 200, 12), c(505, 190, 14), st(690, 100, 36), st(90, 80, 28), h(700, 470, 24)),
+  A('magic', 'Flying saucer', 'Platillo volante', bg, both(st(90, 90, 34), st(180, 170, 20)), c(660, 470, 74), e(660, 470, 125, 20, -15), p('M300 330 L220 610 H580 L500 330Z'), p('M280 240 Q280 80 400 80 Q520 80 520 240Z'), e(400, 185, 55, 62), both(L('M375 128 Q360 100 345 105'), D(343, 105, 9), e(380, 180, 14, 22, 15)), L('M385 220 Q400 232 415 220'), e(400, 280, 270, 70), e(400, 250, 150, 34), ...[180, 270, 400, 530, 620].map((x, i) => c(x, [285, 315, 322, 315, 285][i], 17)), T(330, 440, .55, e(120, 130, 100, 60), c(30, 100, 42), L('M70 180 V230 M170 180 V230', 14), D(18, 95, 7), c(90, 120, 20), c(150, 140, 24)), c(110, 450, 46), c(95, 440, 12), c(125, 468, 9)),
+  A('magic', 'Pirate ship', 'Barco pirata', bg, sun(110, 90, 42), cl(680, 80, .8), L('M400 400 V50 M250 400 V130 M560 400 V130', 12), g('400,50 400,10 470,30'), p('M310 80 H490 Q520 160 490 240 H310 Q340 160 310 80Z'), c(405, 145, 34), r(388, 168, 34, 24, 6), D(393, 145, 8), D(417, 145, 8), L('M370 205 L440 225 M440 205 L370 225', 7), p('M180 150 H310 Q330 210 310 270 H180 Q205 210 180 150Z'), p('M495 150 H625 Q650 210 625 270 H495 Q515 210 495 150Z'), p('M310 260 H490 Q510 310 490 360 H310 Q330 310 310 260Z'), p('M110 350 L220 390 H590 L690 330 L710 370 Q680 520 600 540 H220 Q130 500 110 350Z'), p('M128 420 Q170 440 230 440 H600 Q660 435 698 410 L690 450 Q660 470 600 472 H230 Q170 470 140 450Z'), ...[250, 340, 430, 520].map(x => c(x, 505, 17)), sea(530)),
+  /* food */
+  A('food', 'Ice cream', 'Helado', bg, g('290,320 510,320 400,590'), L('M330 325 L437 500 M385 325 L465 440 M470 325 L363 500 M415 325 L335 440', 4), c(315, 250, 88), c(485, 250, 88), c(400, 150, 92), p('M225 290 Q240 340 280 325 Q310 350 345 325 Q375 350 400 325 Q430 350 460 325 Q495 350 520 325 Q560 340 575 290 Q400 330 225 290Z'), c(400, 45, 30), L('M400 18 Q410 0 435 2'), kaw(400, 160, .9), ...[[270, 210, 30], [330, 280, -20], [530, 230, 10], [350, 100, -40], [450, 95, 30]].map(([x, y, a]) => e(x, y, 17, 7, a)), both(h(110, 180, 34), st(130, 400, 34), h(180, 510, 22))),
+  A('food', 'Pizza', 'Pizza', bg, p('M130 160 Q400 40 670 160 L640 215 Q400 110 160 215Z'), p('M160 215 Q400 110 640 215 L400 580Z'), c(300, 240, 40), c(492, 240, 42), c(390, 340, 40), c(410, 465, 27), p('M365 210 q15 -34 40 -12 q24 -20 32 12 q-16 14 -28 8 v22 h-18 v-22 q-14 6 -26 -8Z'), e(300, 330, 24, 14, 40), e(480, 330, 24, 14, -40), c(570, 215, 15), c(570, 215, 6), c(345, 420, 14), c(345, 420, 6), p('M420 395 Q460 375 470 400 Q450 425 420 395Z'), both(fl(100, 420, 1.1), h(170, 520, 24))),
+  A('food', 'Birthday cake', 'Tarta de cumpleaños', bg, floor(500), e(400, 535, 310, 40), r(170, 370, 460, 160, 18), p('M170 385 Q170 370 188 370 H612 Q630 370 630 385 V420 Q600 450 572 420 Q545 460 515 420 Q487 450 458 420 Q430 460 400 420 Q370 450 342 420 Q313 460 285 420 Q257 450 228 420 Q200 455 170 420Z'), r(250, 235, 300, 135, 16), p('M250 250 Q250 235 268 235 H532 Q550 235 550 250 V275 Q525 305 500 275 Q475 310 450 275 Q425 305 400 275 Q375 310 350 275 Q325 305 300 275 Q275 305 250 275Z'), ...[310, 370, 430, 490].flatMap(x => [r(x - 11, 160, 22, 76, 4), p(`M${x} 112 Q${x + 22} 142 ${x} 156 Q${x - 22} 142 ${x} 112Z`)]), ...[215, 290, 365, 440, 515, 585].map(x => c(x, 485, 15)), h(340, 335, 16), h(400, 335, 16), h(460, 335, 16), both(L('M90 200 Q100 330 80 480'), e(90, 130, 52, 66))),
+  A('food', 'Strawberry', 'Fresa', bg, land(520), p('M400 570 Q170 420 190 240 Q220 130 400 170 Q580 130 610 240 Q630 420 400 570Z'), p('M400 190 Q330 240 250 220 Q290 180 275 140 Q340 150 370 120 Q380 80 370 40 L425 35 Q420 85 432 120 Q470 150 530 140 Q510 185 550 220 Q470 240 400 190Z'), kaw(400, 340, 1.3), ...[[260, 290], [540, 290], [330, 270], [470, 270], [290, 420], [510, 420], [400, 440], [350, 490], [450, 490]].map(([x, y]) => e(x, y, 8, 13)), both(fl(100, 480), T(40, 90, 1, h(60, 50, 30)))),
+  A('food', 'Watermelon', 'Sandía', bg, p('M90 230 H710 Q700 540 400 545 Q100 540 90 230Z'), p('M125 230 H675 Q665 505 400 510 Q135 505 125 230Z'), p('M155 230 H645 Q635 475 400 480 Q165 475 155 230Z'), kaw(400, 330, 1.3), ...[[230, 280], [270, 370], [350, 430], [450, 430], [530, 370], [570, 280], [310, 270], [490, 270]].map(([x, y]) => e(x, y, 10, 16)), both(fl(120, 100, 1), h(260, 110, 28)), st(400, 100, 44)),
+  A('food', 'Pineapple', 'Piña', bg, floor(520), both(p('M390 200 Q260 180 220 90 Q330 90 392 180Z'), p('M392 190 Q300 120 300 20 Q380 70 400 170Z')), p('M400 200 Q340 90 400 5 Q460 90 400 200Z'), e(400, 380, 155, 195), L('M285 250 L525 490 M260 310 L480 550 M340 200 L552 410 M515 250 L275 490 M540 310 L320 550 M460 200 L248 410', 4), e(400, 390, 90, 58), kaw(400, 382, .85), both(st(110, 130, 36), tulip(120, 420))),
+  A('food', 'Doughnut', 'Dónut', bg, c(400, 300, 260), p('M400 65 Q640 70 630 300 Q650 350 600 380 Q600 440 545 440 Q520 510 455 490 Q410 550 360 500 Q290 530 265 460 Q195 450 205 385 Q150 350 170 290 Q170 70 400 65Z'), c(400, 290, 82), ...[[260, 180, 30], [340, 130, -20], [450, 120, 40], [550, 190, 10], [570, 290, 70], [530, 370, -30], [450, 430, 20], [370, 440, -50], [290, 400, 30], [230, 320, 80], [240, 250, -20], [320, 200, 60], [490, 220, -60]].map(([x, y, a]) => e(x, y, 24, 9, a)), both(h(80, 90, 32), h(80, 510, 32))),
+  A('food', 'Fruit bowl', 'Frutero', bg, floor(490), p('M250 330 Q150 250 200 120 Q225 110 235 130 Q230 240 330 300Z'), c(330, 250, 74), L('M330 178 Q335 150 355 145'), p('M340 165 Q380 130 410 155 Q380 185 340 165Z'), c(470, 260, 70), c(470, 260, 6), p('M560 350 Q530 270 575 230 Q570 190 600 170 Q635 190 630 230 Q680 280 640 350Z'), ...[[390, 330], [430, 345], [400, 370], [350, 340]].map(([x, y]) => c(x, y, 26)), p('M150 350 H650 Q640 510 480 520 H320 Q160 510 150 350Z'), r(135, 335, 530, 34, 16), r(320, 515, 160, 32, 10), ...[230, 315, 400, 485, 570].map(x => fl(x, 435, .8)), both(st(90, 90, 28)), h(400, 90, 34)),
+  /* nature and seasons */
+  A('nature', 'Cactus friends', 'Cactus amigos', bg, floor(480), p('M210 400 V210 Q210 130 280 130 Q350 130 350 210 V400Z'), p('M215 300 Q140 310 135 230 Q135 200 158 200 Q182 200 182 230 Q185 260 215 255Z'), p('M345 270 Q420 275 420 200 Q420 172 397 172 Q374 172 374 200 Q372 225 345 225Z'), fl(280, 118, .8), kaw(280, 250, .75), p('M190 395 H370 L350 520 H210Z'), r(175, 380, 210, 36, 8), c(570, 330, 92), L('M570 238 V420 M520 253 Q490 330 520 405 M620 253 Q650 330 620 405', 4), fl(570, 228, .8), D(550, 330, 8), D(590, 330, 8), smile(570, 345, 12), p('M480 410 H660 L642 520 H498Z'), r(465, 395, 210, 34, 8), h(570, 475, 20), g('225,440 250,475 275,440 300,475 325,440 300,500 250,500'), sun(690, 90, 42), cl(110, 90, .7)),
+  A('nature', 'Mushroom house', 'Casa seta', bg, land(490), p('M300 330 Q300 480 270 540 Q400 570 530 540 Q500 480 500 330Z'), p('M130 340 Q140 70 400 70 Q660 70 670 340 Q400 400 130 340Z'), c(400, 150, 44), c(260, 220, 38), c(540, 220, 38), c(330, 300, 26), c(470, 300, 26), c(190, 310, 20), c(610, 310, 20), p('M355 550 V460 Q400 400 445 460 V550Z'), D(430, 505, 6), c(320, 420, 24), L('M320 396 V444 M296 420 H344', 4), c(480, 420, 24), L('M480 396 V444 M456 420 H504', 4), T(600, 420, .4, p('M60 120 H140 L150 260 H50Z'), p('M0 130 Q10 0 100 0 Q190 0 200 130Z'), c(100, 60, 24)), tulip(110, 440), tulip(180, 470), T(60, 60, .35, e(80, 80, 70, 48), e(60, 20, 26, 40, -20), e(100, 20, 26, 40, 20), L('M60 36 V124 M95 36 V124', 12)), p('M355 550 H445 L490 610 H310Z')),
+  A('nature', 'At the beach', 'En la playa', bg, sun(120, 100, 52), cl(660, 80, .9), sea(290), p('M-10 400 Q300 350 810 420 V610 H-10Z'), L('M560 500 L500 190', 11), p('M320 240 Q370 90 490 100 Q630 90 690 200 Q640 185 600 215 Q550 180 505 225 Q450 195 410 240 Q360 215 320 240Z'), p('M410 240 Q430 140 490 100 Q570 130 600 215 Q550 180 505 225 Q450 195 410 240Z'), p('M130 540 V440 H165 V465 H190 V440 H225 V465 H250 V440 H285 V540Z'), p('M170 440 V390 H245 V440'), L('M207 390 V340'), g('207,340 207,368 245,354'), p('M190 540 V505 Q207 485 225 505 V540Z'), p('M340 470 H430 L415 560 H355Z'), L('M345 470 Q385 420 425 470'), c(680, 520, 50), p('M680 470 Q650 520 680 570 Q710 520 680 470Z'), st(520, 560, 32), T(250, 215, .5, p('M0 100 H200 L160 150 H40Z'), p('M95 90 V0 L20 90Z'), p('M108 90 V20 L170 90Z'))),
+  A('nature', 'Christmas tree', 'Árbol de Navidad', bg, floor(520), r(370, 480, 60, 60), p('M400 270 L570 490 Q400 530 230 490Z'), p('M400 170 L535 365 Q400 400 265 365Z'), p('M400 75 L500 250 Q400 280 300 250Z'), st(400, 60, 46), ...[[370, 215], [430, 190], [330, 330], [400, 320], [470, 335], [290, 455], [365, 440], [440, 460], [510, 450]].map(([x, y]) => c(x, y, 17)), r(90, 440, 120, 100, 6), r(136, 440, 28, 100), p('M150 440 Q90 400 110 385 Q140 380 150 440 Q160 380 190 385 Q210 400 150 440Z'), r(600, 420, 130, 120, 6), r(600, 465, 130, 28), p('M665 420 Q600 375 620 360 Q655 355 665 420 Q675 355 710 360 Q730 375 665 420Z'), bub([[90, 90, 14], [180, 180, 12], [120, 290, 15], [620, 100, 14], [700, 200, 13], [640, 290, 12], [230, 70, 11]])),
+  A('nature', 'Pumpkin', 'Calabaza', bg, land(500), p('M375 170 Q380 90 330 60 L385 40 Q430 90 425 170Z'), both(e(235, 350, 110, 160), e(310, 345, 110, 175)), e(400, 345, 95, 182), both(g('290,280 335,220 370,290')), g('400,310 380,345 420,345'), p('M260 390 Q400 440 540 390 Q520 490 400 495 Q280 490 260 390Z'), r(330, 410, 36, 32), r(435, 410, 36, 32), r(382, 462, 36, 32), L('M425 110 Q500 60 540 110 Q560 150 520 150 Q500 130 530 110'), p('M130 70 A60 60 0 1 0 180 160 A50 50 0 0 1 130 70Z'), T(600, 40, .8, p('M80 60 Q60 20 0 30 Q30 50 25 80 Q50 70 65 95 Q80 75 95 95 Q110 70 135 80 Q130 50 160 30 Q100 20 80 60Z')), st(230, 90, 22), st(735, 230, 20)),
+  A('nature', 'Vase of flowers', 'Jarrón de flores', bg, floor(510), L('M400 380 V170 M370 380 Q330 280 270 220 M430 380 Q470 280 530 220 M350 380 Q270 340 200 340 M450 380 Q530 340 600 340', 8), petal(400, 140, 56, 10, 34, 19), c(400, 140, 34), fl(255, 200, 1.9, 6), fl(545, 200, 1.9, 6), petal(180, 340, 40, 8, 26, 15), c(180, 340, 23), petal(620, 340, 40, 8, 26, 15), c(620, 340, 23), both(p('M345 330 Q280 310 270 270 Q330 270 350 320Z')), p('M320 370 H480 Q470 410 510 450 Q540 530 470 565 H330 Q260 530 290 450 Q330 410 320 370Z'), r(305, 355, 190, 30, 12), p('M284 465 Q400 505 516 465 L522 500 Q400 540 278 500Z'), h(400, 440, 20), both(st(90, 90, 26), h(120, 470, 24))),
+  /* things that go */
+  A('go', 'Fire engine', 'Camión de bomberos', bg, cl(140, 70, .8), sun(700, 80, 42), floor(470), r(-10, 520, 820, 24), p('M80 460 V260 H520 V180 H650 Q690 180 705 230 L730 320 V460Z'), r(80, 380, 650, 26), p('M560 215 H640 Q660 215 670 250 L682 300 H560Z'), r(560, 145, 60, 36, 10), r(110, 180, 380, 26, 6), r(110, 225, 380, 26, 6), ...[150, 210, 270, 330, 390, 450].map(x => r(x, 204, 14, 24)), r(110, 285, 90, 75, 6), r(220, 285, 90, 75, 6), c(420, 322, 44), c(420, 322, 24), c(420, 322, 8), c(712, 425, 17), wheel(200, 465, 56), wheel(600, 465, 56), D(200, 465, 7), D(600, 465, 7)),
+  A('go', 'Aeroplane', 'Avión', bg, cl(150, 480, 1.2), cl(620, 520, 1), cl(660, 90, .8), sun(110, 100, 45), p('M560 250 L640 100 H700 L690 270Z'), p('M330 260 L400 120 H460 L450 260Z'), p('M90 320 Q130 230 280 235 H620 Q700 240 720 290 Q700 340 600 375 H240 Q110 380 90 320Z'), p('M120 290 Q150 245 220 240 L225 300 H112Z'), ...[270, 330, 390, 450, 510, 570].map(x => c(x, 288, 19)), p('M330 335 H480 L400 480 H330Z'), c(355, 440, 22), p('M600 330 H690 L720 390 H650Z'), L('M100 335 Q300 350 640 345', 4), D(150, 335, 8), smile(175, 345, 14)),
+  A('go', 'Helicopter', 'Helicóptero', bg, cl(100, 230, .7), cl(690, 480, .9), land(540), L('M360 180 V110', 12), e(230, 105, 150, 16), e(490, 105, 150, 16), c(360, 105, 18), p('M480 260 L700 230 V275 L490 340Z'), c(710, 250, 48), petal(710, 250, 24, 4, 20, 9), c(710, 250, 8), p('M150 330 Q160 180 340 180 Q510 185 520 300 Q520 420 380 430 H260 Q150 425 150 330Z'), p('M165 310 Q180 205 300 200 V310Z'), win(330, 225, 80, 84), win(430, 235, 60, 60), h(370, 372, 26), L('M250 430 V480 M410 430 V480', 9), r(180, 478, 310, 22, 11), sun(725, 90, 32)),
+  A('go', 'Tractor', 'Tractor', bg, land(440), sun(110, 90, 45), cl(640, 80, .8), r(610, 170, 26, 100, 8), p('M330 280 V130 H510 L530 280Z'), r(310, 105, 220, 32, 10), p('M355 160 H485 L498 270 H355Z'), p('M300 270 H700 Q720 275 720 310 V430 H300Z'), r(540, 300, 150, 26, 6), r(540, 345, 150, 26, 6), c(700, 400, 15), c(280, 420, 130), c(280, 420, 78), c(280, 420, 30), ...around('', 280, 420, 104, 12, (x, y) => c(x, y, 12)), c(620, 465, 82), c(620, 465, 46), c(620, 465, 16), T(20, 440, .8, tulip(40, 40)), c(640, 135, 15), c(665, 100, 20)),
+  A('go', 'Submarine', 'Submarino', bg, p('M-10 540 Q200 500 400 540 T810 530 V610 H-10Z'), L('M400 170 V80 H460', 16), r(455, 60, 34, 42, 8), p('M310 210 Q315 150 360 150 H450 Q495 150 500 210Z'), g('655,310 740,220 740,410'), c(745, 315, 22), e(390, 315, 290, 120), ...[230, 370, 510].flatMap(x => [c(x, 300, 48), c(x, 300, 32)]), D(222, 296, 6), D(240, 296, 6), smile(231, 306, 8), L('M130 375 Q390 440 650 375'), T(60, 90, .6, p('M20 90 Q110 30 200 90 L260 50 V140 L200 100 Q110 160 20 90Z'), D(70, 82, 9)), T(560, 460, .6, p('M20 90 Q110 30 200 90 L260 50 V140 L200 100 Q110 160 20 90Z'), D(70, 82, 9)), bub([[620, 90, 22], [680, 150, 14], [570, 150, 12], [90, 480, 16]]), p('M170 565 Q130 490 180 440 Q220 500 200 565Z'), st(360, 560, 34)),
+  A('go', 'School bus', 'Autobús escolar', bg, cl(150, 60, .7), land(420), floor(470), p('M80 450 V170 Q80 120 130 120 H580 Q620 120 630 170 L645 270 H700 Q730 275 730 310 V450Z'), ...[115, 215, 315, 415].flatMap(x => [r(x, 165, 80, 90, 8), c(x + 40, 218, 24), D(x + 32, 216, 4), D(x + 48, 216, 4), smile(x + 40, 224, 7)]), r(520, 165, 80, 270, 8), L('M560 165 V435'), r(80, 290, 420, 24), r(80, 340, 420, 24), c(710, 350, 17), r(690, 405, 60, 34, 8), wheel(200, 455, 58), wheel(640, 455, 58), D(200, 455, 7), D(640, 455, 7), r(330, 520, 90, 18), r(130, 550, 90, 18), r(520, 550, 90, 18), sun(720, 80, 36)),
+  /* toys and music */
+  A('play', 'Teddy bear', 'Osito de peluche', bg, floor(510), both(c(290, 95, 50), c(290, 95, 27)), both(e(250, 370, 48, 85, 35), e(290, 520, 68, 60), c(285, 525, 36)), e(400, 410, 140, 130), e(400, 425, 84, 86), c(400, 190, 135), e(400, 235, 62, 48), e(400, 212, 25, 17), L('M400 229 V245 M375 248 Q400 272 425 248'), eyes(400, 170, 50, 14), both(p('M400 325 L320 290 V360Z')), c(400, 325, 19), h(400, 430, 30), L('M480 110 l26 20 M508 106 l-28 28', 4), both(st(100, 110, 34), h(110, 300, 26)), both(r(50, 440, 90, 90, 8), c(95, 485, 24))),
+  A('play', 'Guitar', 'Guitarra', bg, W('translate(60 80) scale(.83) rotate(35 400 300)', r(372, -90, 56, 90, 10), r(380, -5, 40, 260), L('M380 40 H420 M380 85 H420 M380 130 H420 M380 175 H420', 4), p('M400 210 Q300 200 295 290 Q300 340 270 380 Q230 480 300 530 Q400 580 500 530 Q570 480 530 380 Q500 340 505 290 Q500 200 400 210Z'), p('M400 240 Q330 235 325 300 Q330 350 300 390 Q270 470 320 505 Q400 545 480 505 Q530 470 500 390 Q470 350 475 300 Q470 235 400 240Z'), c(400, 370, 52), r(340, 455, 120, 24, 6), L('M388 0 V455 M400 0 V455 M412 0 V455', 3), both(c(360, -70, 11), c(360, -40, 11))), ...[[120, 120], [60, 360], [640, 420]].map(([x, y]) => [L(`M${x + 20} ${y} V${y - 80} L${x + 80} ${y - 95} V${y - 15}`, 8), e(x, y + 5, 24, 17, -20), e(x + 60, y - 10, 24, 17, -20)]), st(300, 70, 30), st(710, 270, 26), h(90, 470, 32), h(640, 540, 26)),
+  /* mandalas and patterns */
+  A('mandalas', 'Flower mandala', 'Mandala de flor', bg, c(400, 300, 285), petal(400, 300, 220, 16, 60, 38), petal(400, 300, 160, 12, 56, 36, 15), petal(400, 300, 104, 8, 48, 32), petal(400, 300, 60, 8, 30, 18, 22.5), c(400, 300, 36), c(400, 300, 16), both(fl(60, 70, 1), fl(60, 530, 1))),
+  A('mandalas', 'Star mandala', 'Mandala de estrella', bg, c(400, 300, 288), g(starPts(400, 300, 280, .72, 12)), g(starPts(400, 300, 215, .7, 12)), ring(236, 12, (x, y) => c(x, y, 13), -90), g(starPts(400, 300, 165, .62, 8)), ring(135, 8, (x, y) => c(x, y, 14), -90), g(starPts(400, 300, 105, .5, 8)), c(400, 300, 46), g(starPts(400, 300, 36, .5, 6)), both(st(60, 70, 42), st(60, 530, 42))),
+  A('mandalas', 'Heart mandala', 'Mandala de corazones', bg, c(400, 300, 288), ...[0, 45, 90, 135, 180, 225, 270, 315].map(a => W(`rotate(${a} 400 300)`, h(400, 105, 58), h(400, 100, 32))), ring(250, 8, (x, y) => c(x, y, 22), -67.5), c(400, 300, 140), ...[0, 60, 120, 180, 240, 300].map(a => W(`rotate(${a} 400 300)`, h(400, 215, 34))), ring(100, 6, (x, y) => c(x, y, 14), -60), c(400, 300, 52), h(400, 298, 30), both(h(65, 75, 36), h(65, 535, 36))),
+  A('mandalas', 'Snowflake', 'Copo de nieve', bg, ...[0, 60, 120, 180, 240, 300].map(a => W(`rotate(${a} 400 300)`, r(385, 40, 30, 220), W('rotate(-45 400 130)', r(330, 120, 70, 20, 6)), W('rotate(45 400 130)', r(400, 120, 70, 20, 6)), W('rotate(-45 400 195)', r(335, 185, 65, 20, 6)), W('rotate(45 400 195)', r(400, 185, 65, 20, 6)), g('400,8 428,40 400,72 372,40'))), g(starPts(400, 300, 88, .78, 6)), g(starPts(400, 300, 54, .55, 6)), c(400, 300, 20), both(st(80, 90, 34, .4, 6), st(80, 510, 34, .4, 6), c(60, 300, 18), c(150, 200, 12), c(150, 400, 12))),
+  A('mandalas', 'Magic fish', 'Pez mágico', bg, both([]), p('M580 300 L770 150 Q710 300 770 450Z'), p('M610 300 L745 200 Q705 300 745 400Z'), p('M250 170 Q400 20 540 165Z'), p('M300 430 Q400 560 500 425Z'), p('M60 310 Q200 100 420 140 Q560 170 630 300 Q560 440 420 470 Q200 510 60 310Z'), ...[0, 1, 2, 3, 4].flatMap(i => Array.from({ length: [3, 4, 3, 4, 2][i] }, (_, j, n = [3, 4, 3, 4, 2][i]) => c(570 - i * 66, 305 + (j - (n - 1) / 2) * 62, 34))), p('M60 310 Q130 200 245 158 Q310 305 240 462 Q130 430 60 310Z'), c(165, 275, 38), c(168, 278, 22), D(170, 280, 12), L('M80 335 Q120 365 155 350'), c(215, 345, 15), bub([[70, 170, 20], [110, 100, 28], [60, 60, 14]]), sea(545)),
+  ];
+})();
+const FREE_CATS = [['animals', 'Animals', 'Animales'], ['magic', 'Magic', 'Fantasía'], ['food', 'Yummy', 'Cosas ricas'], ['nature', 'Nature and seasons', 'Naturaleza y estaciones'], ['go', 'Things that go', 'Vehículos'], ['play', 'Toys and music', 'Juguetes y música'], ['mandalas', 'Mandalas and patterns', 'Mandalas y figuras']];
+DRAWINGS.push(...FREE); // days are 0-30, the centre starts at 31
+
 (() => {
 const KEY = 'daily-workbook-2027-01', KEY2 = KEY + '-v2';
 const SUBJ = {
@@ -693,7 +784,9 @@ const SUBJ = {
   colour: { name: 'Colouring', es: 'Dibujo' },
 };
 const KEYS = Object.keys(SUBJ), DAYS = 31;
-const COL = { red: '#e53935', orange: '#fb8c00', yellow: '#fdd835', green: '#43a047', 'light blue': '#7fd0f5', blue: '#1e66d0', purple: '#8e44ad', pink: '#f48fb1', brown: '#8d5a3b', black: '#333333', grey: '#a3a9b5', white: '#ffffff' };
+const bi = (en, es) => `<span class="bi">${en}<small lang="es">${es}</small></span>`; // English with Spanish underneath
+const COL = { red: '#e53935', orange: '#fb8c00', yellow: '#fdd835', green: '#43a047', 'light blue': '#7fd0f5', blue: '#1e66d0', purple: '#8e44ad', pink: '#f48fb1', brown: '#8d5a3b', black: '#333333', grey: '#a3a9b5', white: '#ffffff',
+  turquoise: '#26b5b0', 'light green': '#a5d66f', 'dark green': '#1f6b3a', 'dark blue': '#1b2f7a', lilac: '#c9b0ec', peach: '#ffc9a3', tan: '#c99a6b', gold: '#d9a520' };
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const $ = (s, r = app) => r.querySelector(s), $$ = (s, r = app) => [...r.querySelectorAll(s)];
@@ -705,13 +798,21 @@ try {
   if (now) state = JSON.parse(now) || state;
   else { const old = JSON.parse(localStorage.getItem(KEY) || 'null'); if (old && old.days) for (const d in old.days) if (old.days[d].colour) state.days[d] = { colour: old.days[d].colour }; } // drawings from version 1 are kept
 } catch (e) {}
+state.free = state.free || {};
+if (!(state.v >= 3)) { // version 3 has one reading a day: keep the answers to the first text when a day was half done
+  for (const d in state.days) { const x = state.days[d].reading; if (x && !x.done && x.ans && x.ans.length > 3) x.ans.length = 3; }
+  state.v = 3;
+}
 const save = () => { try { localStorage.setItem(KEY2, JSON.stringify(state)); saveFailed = false; } catch (e) { saveFailed = true; } };
 const rec = (d, k) => (state.days[d] || {})[k];
 const setRec = (d, k, v) => { (state.days[d] = state.days[d] || {})[k] = v; save(); };
+// Drawings: a number is the picture of that day, 'f1'..'f50' belong to the colouring centre.
+const isF = id => String(id)[0] === 'f', ix = id => isF(id) ? 30 + +id.slice(1) : id - 1;
+const cget = id => isF(id) ? state.free[id] : rec(id, 'colour'), cset = (id, v) => { if (isF(id)) { state.free[id] = v; save(); } else setRec(id, 'colour', v); };
 const paint = {}; // day -> data URL of brush strokes
 let db = null;
 const openDB = () => new Promise(res => { try { const r = indexedDB.open(KEY, 1); r.onupgradeneeded = () => r.result.createObjectStore('paint'); r.onsuccess = () => { db = r.result; const st = db.transaction('paint').objectStore('paint'), c = st.openCursor(); c.onsuccess = () => { const k = c.result; if (k) { paint[k.key] = k.value; k.continue(); } else res(); }; c.onerror = res; }; r.onerror = res; } catch (e) { res(); } });
-const savePaint = (d, url) => { if (url) paint[d] = url; else delete paint[d]; if (db) try { const s = db.transaction('paint', 'readwrite').objectStore('paint'); url ? s.put(url, +d) : s.delete(+d); } catch (e) {} };
+const savePaint = (d, url) => { if (url) paint[d] = url; else delete paint[d]; if (db) try { const s = db.transaction('paint', 'readwrite').objectStore('paint'); const k = isF(d) ? d : +d; url ? s.put(url, k) : s.delete(k); } catch (e) {} };
 
 /* ---------- sound ---------- */
 let voices = [];
@@ -759,6 +860,34 @@ const sum = s => `<span class="sum">${s}</span>`;
 const pick = (q, opts, r, x = {}) => { const o = shuffle(opts, r); return { k: 'choice', q, opts: o, a: o.indexOf(opts[0]), ...x }; };
 const num = (q, a, img, sayT, log) => ({ k: 'num', q, a, img, say: sayT || q, log });
 
+const NOUN = { balloons: 'Cuántos globos', snowmen: 'Cuántos muñecos de nieve', crowns: 'Cuántas coronas' };
+const hourEs = o => { const m = /(\d+)/.exec(o)[1]; return `${m === '1' ? 'la' : 'las'} ${m} ${o.includes('half') ? 'y media' : 'en punto'}`; };
+function mathsEs([t, a, b, c]) {
+  switch (t) {
+    case 'count': return `¿${NOUN[b]} puedes contar?`;
+    case 'add': return '¿Cuántos hay en total?';
+    case 'sum': return 'Suma los números.';
+    case 'sub': return c ? `Quita ${b}. ¿Cuántos quedan?` : 'Resta los números.';
+    case 'seq': return '¿Qué número falta?';
+    case 'cmp': return '¿Qué signo va en el medio?';
+    case 'big': return 'Toca el número más grande.';
+    case 'small': return 'Toca el número más pequeño.';
+    case 'ten': return 'Cuenta las decenas y las unidades. ¿Qué número es?';
+    case 'tu': return `¿Cuántas ${b === 'tens' ? 'decenas' : 'unidades'} hay en ${a}?`;
+    case 'clock': return '¿Qué hora es?';
+    case 'shape': return `Toca el ${ES_SHAPE[a]}.`;
+    case 'sides': return `¿Cuántos lados tiene un ${ES_SHAPE[a]}?`;
+    case 'miss': return 'Busca el número que falta.';
+    case 'coins': return '¿Cuántos euros hay?';
+    case 'after': return `¿Qué número va después del ${a}?`;
+    case 'before': return `¿Qué número va antes del ${a}?`;
+    case 'dbl': return `¿Cuál es el doble de ${a}?`;
+    case 'half': return `¿Cuál es la mitad de ${a}?`;
+    case 'even': return `¿El ${a} es par o impar?`;
+    case 'pattern': return '¿Qué viene después?';
+  }
+}
+const mathsBi = (s, r) => { const q = maths(s, r); q.es = mathsEs(s); if (s[0] === 'clock') q.tr = Object.fromEntries(q.opts.map(o => [o, hourEs(o)])); if (s[0] === 'even') q.tr = { odd: 'impar', even: 'par' }; if (s[0] === 'shape') q.tr = ES_SHAPE; return q; };
 function maths(s, r) {
   const [t, a, b, c] = s;
   switch (t) {
@@ -802,8 +931,8 @@ function drill(d, r) {
   for (const k of ['sum', 'sub']) while (out[k].length < 3) { const v = make[k](out[k].length), id = k + ',' + v.join(); if (!seen.has(id)) { seen.add(id); out[k].push(v); } }
   const col = (v, sg) => `<div class="col"><span>${v[0]}</span><span><i>${sg}</i>${v[1]}</span></div>`;
   return {
-    sum: out.sum.map(v => num(v.length > 2 ? 'Add the three numbers.' : 'Add the numbers.', v.reduce((a, b) => a + b), v[1] > 9 ? col(v, '+') : sum(v.join(' + ') + ' ='), v.join(' plus ') + '.', v.join(' + '))),
-    sub: out.sub.map(v => num('Take away.', v[0] - v[1], v[1] > 9 ? col(v, '−') : sum(`${v[0]} − ${v[1]} =`), `${v[0]} take away ${v[1]}.`, `${v[0]} − ${v[1]}`)),
+    sum: out.sum.map(v => ({ es: v.length > 2 ? 'Suma los tres números.' : 'Suma los números.', ...num(v.length > 2 ? 'Add the three numbers.' : 'Add the numbers.', v.reduce((a, b) => a + b), v[1] > 9 ? col(v, '+') : sum(v.join(' + ') + ' ='), v.join(' plus ') + '.', v.join(' + ')) })),
+    sub: out.sub.map(v => ({ es: 'Resta los números.', ...num('Take away.', v[0] - v[1], v[1] > 9 ? col(v, '−') : sum(`${v[0]} − ${v[1]} =`), `${v[0]} take away ${v[1]}.`, `${v[0]} − ${v[1]}`) })),
   };
 }
 const problem = ([en, es, a, img], r) => ({ ...(Array.isArray(a) ? pick(en, a, r, { img, big: a[0].length < 3 ? 1 : 0 }) : num(en, a.split(/(?=[+-])/).reduce((t, x) => t + (x.includes('/') ? x.split('/')[0] / x.split('/')[1] : +x), 0), img)), es, prob: 1, log: '' });
@@ -817,25 +946,26 @@ function lengua(s, r) {
   if (t === 's') return order(q, s[3].split('|'), '', r, s[2]);
   return order(q, [...s[3]], '', r, s[2]);
 }
-const basic = d => BASIC[d - 1][1].split(',').map(x => { const e = x.slice(x.lastIndexOf(' ') + 1), t = x.slice(0, x.lastIndexOf(' ')), an = t[0] === '*', word = t.replace(/^\*|^the /, ''); return { e, word, ph: an ? (/^[aeiou]/.test(word) ? 'an ' : 'a ') + word : t }; });
+const basic = d => BASIC[d - 1][1].split(',').map(x => { const e = x.slice(x.lastIndexOf(' ') + 1), t = x.slice(0, x.lastIndexOf(' ')), an = t[0] === '*', word = t.replace(/^\*|^the /, ''); const full = ES_BASIC[word + e] || ES_BASIC[word], es = full.replace(/^(un|una|el|la) |^~/, ''); return { e, word, es, esq: full[0] === '~' ? `¿Está ${es}?` : `¿Es ${full}?`, ph: an ? (/^[aeiou]/.test(word) ? 'an ' : 'a ') + word : t }; });
 function questions(d, k) {
   const i = d - 1, r = rng(d * 7919 + KEYS.indexOf(k) * 104729); r(); r();
   let out;
   if (k === 'maths') {
-    const m = MATHS[i].filter(s => s[0] !== 'word').map(s => maths(s, r)), { sum: a, sub: b } = drill(d, r), p = PROBLEMS[i].map(x => problem(x, r));
+    const m = MATHS[i].filter(s => s[0] !== 'word').map(s => mathsBi(s, r)), { sum: a, sub: b } = drill(d, r), p = PROBLEMS[i].map(x => problem(x, r));
     out = [m[0], a[0], b[0], p[0], m[1], a[1], b[1], p[1], m[2], a[2], b[2], p[2], ...m.slice(3)];
   }
   if (k === 'lengua') {
     const l = LENGUA[i].map(s => lengua(s, r)), c = CLOZE[i].map(s => { const [q, ...o] = s.split('|'); return pick(q, o, r); }), [t, ...w] = GAPS[i].split('|');
     out = [l[0], c[0], l[1], c[1], l[2], c[2], l[3], c[3], { k: 'gaps', q: 'Completa el texto con estas palabras.', text: t, tiles: mixed(w, r), a: w.join(' / '), sep: ' / ' }];
   }
-  if (k === 'reading') out = [READING, READING2].flatMap(R => R[i].slice(2)).map(([q, ...o]) => pick(q, o, r));
+  if (k === 'reading') out = [...READING[i].slice(2), ...READING_MORE[i].map(s => s.split('|'))].map(([q, ...o]) => pick(q, o, r));
   if (k === 'english') {
     const w = basic(d), three = x => [x, ...shuffle(w.filter(y => y !== x), r).slice(0, 2)], [A, B, C, D] = shuffle(w, r), cp = w.find(x => x.word.length <= 5 && !x.word.includes(' ')), yes = d % 2;
-    const ear = x => pick('Listen. Tap the picture.', three(x).map(y => y.e), r, { big: 1, say: x.word, hint: x.word, names: Object.fromEntries(w.map(y => [y.e, y.word])) });
-    out = [ear(A), match('Match.', [A, B, C].map(x => [x.word, x.e]), r), ear(D), pick('What is it?', three(B).map(x => x.word), r, { img: B.e, words: 1 }),
-      { k: 'choice', q: `Is it ${(yes ? C : A).ph}?`, img: C.e, opts: ['Yes', 'No'], a: yes ? 0 : 1, big: 1, words: 1 },
-      { ...order(`Copy the word: ${cp.word}`, [...cp.word], '', r, cp.e), say: cp.word }];
+    const ear = x => pick('Listen. Tap the picture.', three(x).map(y => y.e), r, { big: 1, say: x.word, hint: x.word, hintEs: x.es, es: 'Escucha. Toca el dibujo.', names: Object.fromEntries(w.map(y => [y.e, `${y.word} (${y.es})`])) });
+    const tr = Object.fromEntries(w.map(y => [y.word, y.es]));
+    out = [ear(A), { ...match('Match.', [A, B, C].map(x => [x.word, x.e]), r), es: 'Une cada palabra con su dibujo.', tr }, ear(D), pick('What is it?', three(B).map(x => x.word), r, { img: B.e, words: 1, es: '¿Qué es?', tr }),
+      { k: 'choice', q: `Is it ${(yes ? C : A).ph}?`, img: C.e, opts: ['Yes', 'No'], a: yes ? 0 : 1, big: 1, words: 1, es: (yes ? C : A).esq, tr: { Yes: 'Sí', No: 'No' } },
+      { ...order(`Copy the word: ${cp.word}`, [...cp.word], '', r, cp.e), say: cp.word, es: `Copia la palabra: ${cp.word} (${cp.es})` }];
   }
   const es = k === 'lengua' || k === 'reading';
   out.forEach(q => { q.lang = es ? 'es' : 'en'; q.say = spoken(q); });
@@ -851,56 +981,60 @@ const spoken = q => {
 };
 
 /* ---------- scores ---------- */
-const score = (d, k) => { const x = rec(d, k); return x && x.done ? { ok: x.ans.filter(a => a.t === 1).length, n: x.ans.length } : null; };
-const stars = s => { const n = !s ? 0 : s.ok === s.n ? 3 : s.ok / s.n >= .5 ? 2 : 1; return `<span class="stars" aria-label="${n} of 3 stars">${[1, 2, 3].map(i => i <= n ? '<b>★</b>' : '★').join('')}</span>`; };
-const fillsOf = d => (rec(d, 'colour') || {}).fills || {};
-const picture = d => `<div class="pic"><div>${drawingSVG(d - 1, fillsOf(d))}</div>${paint[d] ? `<img src="${paint[d]}" alt="">` : ''}<div class="ink">${drawingSVG(d - 1, {}, true)}</div></div>`;
+const score = (d, k) => { const x = rec(d, k); return x && x.done ? { ok: x.ans.filter(a => a.t === 1).length, n: x.ans.length, sk: x.ans.filter(a => a.t === -1).length } : null; };
+const full = (d, k) => { const s = score(d, k); return !!s && !s.sk; };
+const stars = s => { const n = !s || s.sk === s.n ? 0 : s.ok === s.n ? 3 : s.ok / s.n >= .5 ? 2 : 1; return `<span class="stars" aria-label="${n} of 3 stars">${[1, 2, 3].map(i => i <= n ? '<b>★</b>' : '★').join('')}</span>`; };
+const fillsOf = d => (cget(d) || {}).fills || {};
+const picture = d => `<div class="pic"><div>${drawingSVG(ix(d), fillsOf(d))}</div>${paint[d] ? `<img src="${paint[d]}" alt="">` : ''}<div class="ink">${drawingSVG(ix(d), {}, true)}</div></div>`;
 const css = k => `--c:var(--${k})`;
 
 /* ---------- screens ---------- */
-const WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-const LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const WD = [['Mon', 'lun'], ['Tue', 'mar'], ['Wed', 'mié'], ['Thu', 'jue'], ['Fri', 'vie'], ['Sat', 'sáb'], ['Sun', 'dom']];
+const LONG = [['Sunday', 'Domingo'], ['Monday', 'Lunes'], ['Tuesday', 'Martes'], ['Wednesday', 'Miércoles'], ['Thursday', 'Jueves'], ['Friday', 'Viernes'], ['Saturday', 'Sábado']];
 const date = d => new Date(MONTH.year, MONTH.month, d);
+const NAME = { maths: ['Maths', 'Matemáticas'], lengua: ['Spanish', 'Lengua'], english: ['English', 'Inglés'], reading: ['Reading', 'Lectura'], colour: ['Colouring', 'Colorear'] };
 function home() {
   const n = new Date(), today = n.getFullYear() === MONTH.year && n.getMonth() === MONTH.month ? n.getDate() : 0;
-  const lead = (date(1).getDay() + 6) % 7;
-  app.innerHTML = `<div class="top"><h1>My workbook: ${MONTH.name}</h1><button class="pill" data-go="#/parents">Padres</button></div>
+  const lead = (date(1).getDay() + 6) % 7, some = Object.keys(state.free).filter(f => Object.keys(state.free[f].fills || {}).length || paint[f]).length;
+  app.innerHTML = `<div class="top"><h1>${bi(`My workbook: ${MONTH.name}`, `Mi cuaderno: ${MONTH.es}`)}</h1><button class="pill" data-go="#/parents">Padres</button></div>
   ${saveFailed ? '<div class="panel">This browser is not saving the work. / Este navegador no está guardando el progreso.</div>' : ''}
-  <div class="cal">${WD.map(w => `<div class="wd">${w}</div>`).join('')}${lead ? `<div style="grid-column:span ${lead}"></div>` : ''}${Array.from({ length: DAYS }, (_, i) => i + 1).map(d => `<button class="day${d === today ? ' today' : ''}" data-go="#/day/${d}" aria-label="Day ${d}"><span class="num">${d}</span>${picture(d)}<span class="bars">${KEYS.map(k => `<i class="${rec(d, k) && rec(d, k).done ? 'on' : ''}" style="${css(k)}"></i>`).join('')}</span></button>`).join('')}</div>
-  <div class="legend">${KEYS.map(k => `<span style="${css(k)}"><b></b>${SUBJ[k].name}</span>`).join('')}</div>`;
+  <button class="centre" data-go="#/colour"><span class="row3">${['f16', 'f33', 'f46'].map(picture).join('')}</span><strong>${bi('Colouring centre', 'Centro de colorear')}</strong><span class="meta">${bi(`${FREE.length} drawings${some ? `, ${some} started` : ''}`, `${FREE.length} dibujos${some ? `, ${some} empezados` : ''}`)}</span></button>
+  <div class="cal">${WD.map(w => `<div class="wd">${bi(...w)}</div>`).join('')}${lead ? `<div style="grid-column:span ${lead}"></div>` : ''}${Array.from({ length: DAYS }, (_, i) => i + 1).map(d => `<button class="day${d === today ? ' today' : ''}" data-go="#/day/${d}" aria-label="Day ${d} / Día ${d}"><span class="num">${d}</span>${picture(d)}<span class="bars">${KEYS.map(k => `<i class="${full(d, k) ? 'on' : score(d, k) ? 'on half' : ''}" style="${css(k)}"></i>`).join('')}</span></button>`).join('')}</div>
+  <div class="legend">${KEYS.map(k => `<span style="${css(k)}"><b></b>${NAME[k].join(' / ')}</span>`).join('')}</div>`;
 }
 function day(d) {
-  const all = KEYS.every(k => rec(d, k) && rec(d, k).done);
-  const sub = { maths: `${questions(d, 'maths').length} questions`, lengua: `${questions(d, 'lengua').length} preguntas`, english: BASIC[d - 1][0], reading: `${READING[d - 1][0]} · ${READING2[d - 1][0]}`, colour: DRAWINGS[d - 1].title };
-  app.innerHTML = `<div class="top"><button class="pill" data-go="#/">‹ Month</button><h1>${LONG[date(d).getDay()]} ${d}</h1>${all ? '<b style="color:var(--ok);font-size:26px">Day finished!</b>' : ''}</div>
-  <div class="cards">${KEYS.map(k => { const x = rec(d, k), dn = x && x.done; return `<button class="card${k === 'reading' || k === 'colour' ? ' wide' : ''}" style="${css(k)}" data-go="#/day/${d}/${k}">${k === 'colour' ? picture(d) : `<span class="mark">${SUBJ[k].mark}</span>`}<div class="info"><strong>${SUBJ[k].name}</strong><span class="meta">${esc(sub[k])}</span><div>${dn ? stars(score(d, k)) : `<span class="meta">${x && (x.ans && x.ans.length || x.fills) ? 'Keep going' : 'Start'} ›</span>`}</div></div></button>`; }).join('')}</div>`;
+  const all = KEYS.every(k => full(d, k)), n = k => questions(d, k).length, w = date(d).getDay();
+  const sub = { maths: [`${n('maths')} questions`, `${n('maths')} preguntas`], lengua: [`${n('lengua')} questions`, `${n('lengua')} preguntas`], english: [BASIC[d - 1][0], ES_THEME[d - 1]], reading: [READING[d - 1][0], '5 preguntas'], colour: [DRAWINGS[d - 1].title, ES_DRAW[d - 1][0]] };
+  app.innerHTML = `<div class="top"><button class="pill" data-go="#/">‹ ${bi('Month', 'Mes')}</button><h1>${bi(`${LONG[w][0]} ${d}`, `${LONG[w][1]} ${d}`)}</h1>${all ? `<b style="color:var(--ok);font-size:26px">${bi('Day finished!', '¡Día terminado!')}</b>` : ''}</div>
+  <div class="cards">${KEYS.map(k => { const x = rec(d, k), s = score(d, k); return `<button class="card${k === 'reading' || k === 'colour' ? ' wide' : ''}" style="${css(k)}" data-go="#/day/${d}/${k}">${k === 'colour' ? picture(d) : `<span class="mark">${SUBJ[k].mark}</span>`}<div class="info"><strong>${bi(...NAME[k])}</strong><span class="meta">${bi(...sub[k].map(esc))}</span><div>${s ? stars(s) + (s.sk && k !== 'colour' ? `<span class="meta">${bi(`${s.sk} skipped`, `${s.sk} sin hacer`)}</span>` : '') : `<span class="meta"><b>${x && (x.ans && x.ans.length || x.fills) ? 'Keep going / Sigue' : 'Start / Empezar'} ›</b></span>`}</div></div></button>`; }).join('')}</div>`;
 }
 
-let cur = null;
+let cur = null, pickL = null;
 function exercise(d, k) {
   let x = rec(d, k);
   if (!x) x = { ans: [] };
-  cur = { d, k, qs: questions(d, k), x };
-  x.done && !cur.redo ? finish() : ask();
+  const qs = questions(d, k), gap = qs.findIndex((_, i) => !x.ans[i]);
+  cur = { d, k, qs, x, i: gap < 0 ? qs.length - 1 : gap };
+  x.done ? finish() : ask();
 }
 const shell = inner => {
-  const { d, k, x, qs } = cur, i = x.ans.length;
-  const n1 = READING[d - 1].length - 2, [t, body] = (i < n1 ? READING : READING2)[d - 1];
-  app.innerHTML = `<div style="${css(k)}"><div class="top"><button class="pill" data-go="#/day/${d}">‹ Day ${d}</button><div class="dots" aria-label="Question ${Math.min(i + 1, qs.length)} of ${qs.length}">${qs.map((_, j) => `<i class="${j < i ? (x.ans[j].t === 1 ? 'r' : 'w') : j === i ? 'now' : ''}"></i>`).join('')}</div><strong style="color:var(--c);font-size:24px">${SUBJ[k].name}</strong></div>
+  const { d, k, x, qs } = cur, i = cur.end ? -1 : cur.i, [t, body] = READING[d - 1];
+  app.innerHTML = `<div style="${css(k)}"><div class="top"><button class="pill" data-go="#/day/${d}">‹ ${bi(`Day ${d}`, `Día ${d}`)}</button><div class="dots" aria-label="${i + 1} / ${qs.length}">${qs.map((_, j) => `<i class="${x.ans[j] ? x.ans[j].t === 1 ? 'r' : x.ans[j].t < 0 ? 's' : 'w' : ''}${j === i ? ' now' : ''}"></i>`).join('')}</div><strong style="color:var(--c);font-size:22px">${bi(...NAME[k])}</strong></div>
   ${k === 'reading' ? `<div class="readwrap"><article class="story"><h2>${t}</h2><p>${body}</p></article>${inner}</div>` : inner}</div>`;
 };
 function ask() {
-  const i = cur.x.ans.length, q = cur.qs[i];
+  const i = cur.i, q = cur.qs[i], was = cur.x.ans[i], tr = o => q.tr && q.tr[o] && !q.shapes ? `<small lang="es">${esc(q.tr[o])}</small>` : ''; cur.end = false; pickL = null;
   Object.assign(cur, { q, sel: null, tries: 0, first: null, over: false, seq: [], val: '', pairs: 0, errs: 0, bad: [] });
   const img = q.img ? `<div class="img">${q.img}</div>` : '';
   let body = '';
-  if (q.k === 'choice') body = `<div class="opts">${q.opts.map((o, j) => `<button class="opt${q.big ? ' big' : ''}" data-opt="${j}"${q.shapes ? ` aria-label="shape ${j + 1}"` : ''}>${q.shapes ? shape(o) : esc(o)}</button>`).join('')}</div>${q.hint ? '<button class="pill" data-hint style="align-self:center">Show me the word</button>' : ''}`;
+  if (q.k === 'choice') body = `<div class="opts">${q.opts.map((o, j) => `<button class="opt${q.big ? ' big' : ''}" data-opt="${j}"${q.shapes ? ` aria-label="shape ${j + 1}"` : ''}>${q.shapes ? shape(o) : esc(o)}${tr(o)}</button>`).join('')}</div>${q.hint ? `<button class="pill" data-hint style="align-self:center">${bi('Show me the word', 'Enséñame la palabra')}</button>` : ''}`;
   if (q.k === 'num') body = `<div class="slot num" aria-live="polite"></div><div class="pad">${[1, 2, 3, 4, 5, 'del', 6, 7, 8, 9, 0].map(n => `<button data-key="${n}" ${n === 'del' ? 'aria-label="Delete"' : ''}>${n === 'del' ? '⌫' : n}</button>`).join('')}</div>`;
   if (q.k === 'order') body = `<div class="slot"></div><div class="tiles">${q.tiles.map((t, j) => `<button class="tile" data-tile="${j}">${esc(t)}</button>`).join('')}</div>`;
   if (q.k === 'gaps') body = `<p class="gaps"></p><div class="tiles">${q.tiles.map((t, j) => `<button class="tile" data-tile="${j}">${esc(t)}</button>`).join('')}</div>`;
-  if (q.k === 'match') body = `<div class="match">${q.L.map((l, j) => { const R = q.R[j], e = q.lang === 'en' || /\p{Extended_Pictographic}/u.test(q.pairs[R][1]); return `<button class="opt" data-l="${l}">${esc(q.pairs[l][0])}</button><button class="opt${e ? ' pic1' : ''}" data-m="${R}">${esc(q.pairs[R][1])}</button>`; }).join('')}</div>`;
-  shell(`<section class="sheet"><div class="q">${sayBtn(q.say, q.lang)}<h2>${esc(q.q).replace('___', '<span class="gap"></span>')}</h2>${q.es ? '<button class="pill" data-es>En español</button>' : ''}</div>${img}${body}<div class="foot"><div class="msg" role="status"></div>${q.k === 'match' ? '' : '<button class="go" data-check disabled>Check</button>'}</div></section>`);
+  if (q.k === 'match') body = `<div class="match">${q.L.map((l, j) => { const R = q.R[j], e = q.lang === 'en' || /\p{Extended_Pictographic}/u.test(q.pairs[R][1]); return `<button class="opt" data-l="${l}">${esc(q.pairs[l][0])}${tr(q.pairs[l][0])}</button><button class="opt${e ? ' pic1' : ''}" data-m="${R}">${esc(q.pairs[R][1])}</button>`; }).join('')}</div>`;
+  shell(`<section class="sheet"><div class="q">${sayBtn(q.say, q.lang)}<h2>${esc(q.q).replace('___', '<span class="gap"></span>')}</h2></div>${q.es ? `<div class="q tr">${q.prob ? sayBtn(q.es, 'es') : ''}<p lang="es">${esc(q.es)}</p></div>` : ''}${img}${body}<div class="foot"><button class="pill nav" data-back>‹ ${bi('Back', 'Atrás')}</button><div class="msg" role="status"></div><button class="pill nav" data-skip>${was ? bi('Next', 'Siguiente') : bi('Skip', 'Saltar')} ›</button>${q.k === 'match' ? '' : `<button class="go" data-check disabled>${bi('Check', 'Comprobar')}</button>`}</div></section>`);
   if (q.k === 'gaps') refresh();
+  if (was && was.t >= 0) msg('You did this one. You can try it again.', was.t ? 'ok' : '', 'Esta ya la hiciste. Puedes repetirla.');
   cur.t0 = Date.now();
   if (q.hint) say(q.say, 'en');
 }
@@ -915,65 +1049,89 @@ function refresh() {
   if (q.k === 'gaps') { let n = 0; $('.gaps').innerHTML = esc(q.text).replace(/ ?___ ?/g, () => { const i = n++; return i < cur.seq.length ? ` <button class="gap on" data-un="${i}">${esc(q.tiles[cur.seq[i]])}</button>` : ' <span class="gap"></span>'; }).replace(/<\/(button|span)>(?=[^ .,»])/g, '</$1> '); $$('[data-tile]').forEach(e => e.classList.toggle('used', cur.seq.includes(+e.dataset.tile))); }
   b.disabled = q.k === 'order' || q.k === 'gaps' ? cur.seq.length !== q.tiles.length : !answer();
 }
-const msg = (t, c) => { const m = $('.msg'); m.textContent = t; m.className = 'msg ' + c; };
-function close(t, given) {
-  const { d, k, x, q, qs } = cur; cur.over = true; x.sec = (x.sec || 0) + Math.min(180, Math.round((Date.now() - cur.t0) / 1000));
-  x.ans.push({ t, g: given, r: q.k === 'match' ? 'todas las parejas' : pretty(right()), q: q.k === 'gaps' ? q.text : q.prob ? `${q.q} (${q.es})` : q.log ? `${q.q} ${q.log}` : q.q + (q.img && !q.img.includes('<') ? ' ' + q.img : '') + (q.img && /sum">/.test(q.img) ? ' ' + q.img.replace(/^.*?<span class="sum">/, '').replace(/<[^>]+>/g, '').replace(/&ensp;/g, ' ') : '') });
-  if (x.ans.length === qs.length) { x.done = true; x.runs = (x.runs || 0) + 1; x.at = new Date().toISOString(); if (x.prev === undefined && x.runs === 1) x.firstOk = x.ans.filter(a => a.t === 1).length; }
+const msg = (t, c, es) => { const m = $('.msg'); m.innerHTML = es ? bi(esc(t), esc(es)) : esc(t); m.className = 'msg ' + c; };
+const entry = (t, given) => { const { q } = cur; return { t, g: given, r: q.k === 'match' ? 'todas las parejas' : pretty(right()), q: q.k === 'gaps' ? q.text : q.log ? `${q.q} ${q.log}` : q.q + (q.img && !q.img.includes('<') && !q.prob ? ' ' + q.img : '') + (q.img && /sum">/.test(q.img) ? ' ' + q.img.replace(/^.*?<span class="sum">/, '').replace(/<[^>]+>/g, '').replace(/&ensp;/g, ' ') : '') }; };
+// The first real answer to a question is never replaced: a later try is kept next to it in "re".
+function keep(e) {
+  const { d, k, x, qs, i } = cur, old = x.ans[i];
+  if (old && old.t !== -1) { if (e.t >= 0) old.re = { t: e.t, g: e.g, n: (old.re ? old.re.n : 0) + 1 }; }
+  else { if (old && e.t >= 0) { e.sk = 1; if (old.g) { e.g = old.g; if (e.t === 1) e.t = 2; } } x.ans[i] = e; } // a wrong try before skipping still counts
+  if (!x.done && qs.every((_, j) => x.ans[j])) { x.done = true; x.runs = (x.runs || 0) + 1; x.at = new Date().toISOString(); if (x.runs === 1) x.firstOk = x.ans.filter(a => a.t === 1).length; }
   if (x.done) delete x.redo;
-  if (!x.redo) setRec(d, k, x); // a repeat only replaces the old result once it is complete
-  $$('.sheet .opt,.sheet .tile,.pad button').forEach(e => e.disabled = true);
-  const f = $('.foot'), o = $('[data-check]'); if (o) o.remove();
-  f.insertAdjacentHTML('beforeend', '<button class="go" data-next>Next</button>');
+  if (!x.redo) setRec(d, k, x); // repeating the whole activity only replaces the old result once it is complete
 }
-const YAY = ['Well done!', 'Great job!', 'Super!', 'Fantastic!', 'Brilliant!'];
+function close(t, given) {
+  cur.over = true; cur.x.sec = (cur.x.sec || 0) + Math.min(180, Math.round((Date.now() - cur.t0) / 1000));
+  keep(entry(t, given));
+  $$('.sheet .opt,.sheet .tile,.pad button,.gaps button').forEach(e => e.disabled = true);
+  const o = $('[data-check]'), n = $('[data-skip]'); if (o) o.remove();
+  n.className = 'go'; n.innerHTML = bi('Next', 'Siguiente') + ' ›';
+}
+function forward() {
+  const { x, qs } = cur;
+  if (!cur.over && !x.ans[cur.i]) keep(entry(-1, cur.first || ''));
+  hush();
+  const n = cur.todo ? qs.findIndex((_, j) => j > cur.i && x.ans[j].t === -1) : cur.i + 1;
+  if (n < 0 || n >= qs.length) { cur.todo = false; finish(); } else { cur.i = n; ask(); }
+}
+function back() {
+  hush(); cur.todo = false;
+  if (cur.end) { cur.i = cur.qs.length - 1; ask(); } else if (cur.i > 0) { cur.i--; ask(); } else location.hash = `#/day/${cur.d}${cur.k === 'maths' ? '' : '/' + KEYS[KEYS.indexOf(cur.k) - 1]}`;
+}
+const YAY = [['Well done!', '¡Bien hecho!'], ['Great job!', '¡Buen trabajo!'], ['Super!', '¡Genial!'], ['Fantastic!', '¡Fantástico!'], ['Brilliant!', '¡Estupendo!']], yay = i => { const y = YAY[i % 5]; msg(y[0], 'ok', y[1]); };
 function check() {
   const q = cur.q, g = answer(), ok = g === right(); cur.tries++;
   if (cur.first === null) cur.first = pretty(g);
   chime(ok);
   if (ok) {
     if (q.k === 'choice') $(`[data-opt="${cur.sel}"]`).classList.add('good');
-    msg(YAY[(cur.d + cur.x.ans.length) % 5], 'ok'); close(cur.tries, cur.first);
+    yay(cur.d + cur.i); close(cur.tries, cur.first);
     if (q.k === 'order') say(q.a, q.lang);
   } else if (cur.tries < 2 && !(q.k === 'choice' && q.opts.length < 3)) {
-    msg('Not yet. Try again!', 'no');
+    msg('Not yet. Try again!', 'no', 'Todavía no. ¡Prueba otra vez!');
     if (q.k === 'choice') { const e = $(`[data-opt="${cur.sel}"]`); e.classList.add('bad', 'shake'); e.disabled = true; cur.sel = null; }
     else { const z = $('.slot,.gaps'); z.classList.add('shake'); setTimeout(() => z.classList.remove('shake'), 400); cur.val = ''; cur.seq = []; }
     refresh();
   } else {
     if (q.k === 'choice') { $(`[data-opt="${cur.sel}"]`).classList.add('bad'); $(`[data-opt="${q.a}"]`).classList.add('good'); }
-    msg(q.shapes || q.big && q.k === 'choice' ? 'Look, this is the answer.' : `The answer is: ${right()}`, 'no'); close(0, cur.first);
+    const a = right(); q.shapes || q.big && q.k === 'choice' ? msg('Look, this is the answer.', 'no', 'Mira, esta es la respuesta.') : msg(`The answer is: ${a}`, 'no', `La respuesta es: ${q.tr && q.tr[a] || a}`); close(0, cur.first);
   }
 }
-let pickL = null;
 function tapMatch(e) {
   const q = cur.q;
   if (e.dataset.l !== undefined) { $$('[data-l]').forEach(b => b.classList.remove('sel')); e.classList.add('sel'); pickL = e; say(q.pairs[e.dataset.l][0], q.lang); return; }
-  if (!pickL || !pickL.isConnected || pickL.disabled) { msg('Tap a word on the left first.', 'no'); return; }
+  if (!pickL || !pickL.isConnected || pickL.disabled) { msg('Tap a word on the left first.', 'no', 'Toca primero una palabra de la izquierda.'); return; }
   if (e.dataset.m === pickL.dataset.l) {
     [e, pickL].forEach(b => { b.classList.remove('sel', 'bad'); b.classList.add('good'); b.disabled = true; }); const c = ['#1e66d0', '#c22f77', '#b36200', '#15805a'][cur.pairs % 4]; [e, pickL].forEach(b => { b.style.borderColor = c; b.style.background = c + '22'; b.style.color = c; });
     pickL = null; msg('', ''); chime(true);
-    if (++cur.pairs === q.pairs.length) { msg(YAY[cur.d % 5], 'ok'); close(cur.errs ? 2 : 1, cur.errs ? `${cur.errs} ${cur.errs === 1 ? 'fallo' : 'fallos'}` : 'todas las parejas'); }
-  } else { cur.errs++; chime(false); e.classList.add('shake'); setTimeout(() => e.classList.remove('shake'), 400); msg('Not that one. Try again!', 'no'); }
+    if (++cur.pairs === q.pairs.length) { yay(cur.d); close(cur.errs ? 2 : 1, cur.errs ? `${cur.errs} ${cur.errs === 1 ? 'fallo' : 'fallos'}` : 'todas las parejas'); }
+  } else { cur.errs++; chime(false); e.classList.add('shake'); setTimeout(() => e.classList.remove('shake'), 400); msg('Not that one. Try again!', 'no', 'Esa no es. ¡Prueba otra vez!'); }
 }
 function finish() {
-  const { d, k } = cur, s = score(d, k), nx = KEYS.find(j => !(rec(d, j) && rec(d, j).done));
-  shell(`<section class="sheet done">${stars(s)}<h1>${s.ok === s.n ? 'Perfect!' : s.ok / s.n >= .5 ? 'Very good!' : 'You finished it!'}</h1><p>${s.ok} of ${s.n} right the first time</p><div class="row"><button class="pill" data-redo>Do it again</button>${nx ? `<button class="go" data-go="#/day/${d}/${nx}">Next: ${SUBJ[nx].name}</button>` : `<button class="go" data-go="#/day/${d}">Day finished!</button>`}</div></section>`);
+  const { d, k, x, qs } = cur, s = score(d, k), nx = KEYS.find(j => !(rec(d, j) && rec(d, j).done)); cur.end = true;
+  const [h, he] = s.ok === s.n ? ['Perfect!', '¡Perfecto!'] : s.ok / s.n >= .5 ? ['Very good!', '¡Muy bien!'] : ['You got to the end!', '¡Has llegado al final!'];
+  shell(`<section class="sheet done">${stars(s)}<h1>${bi(h, he)}</h1><p>${bi(`${s.ok} of ${s.n} right the first time`, `${s.ok} de ${s.n} bien a la primera`)}</p>${s.sk ? `<button class="go" data-todo>${bi(`Do the ${s.sk} you skipped`, s.sk === 1 ? 'Hacer la que te has saltado' : `Hacer las ${s.sk} que te has saltado`)}</button>` : ''}
+  <div class="row">${x.ans.length > qs.length ? '' : `<button class="pill" data-back>‹ ${bi('Back', 'Atrás')}</button>`}<button class="pill" data-redo>${bi('Do it all again', 'Repetir todo')}</button>${nx ? `<button class="go" data-go="#/day/${d}/${nx}">${bi(`Next: ${NAME[nx][0]}`, `Siguiente: ${NAME[nx][1]}`)} ›</button>` : `<button class="go" data-go="#/day/${d}">${bi(`Day ${d}`, `Día ${d}`)} ›</button>`}</div></section>`);
 }
 
 /* ---------- colouring ---------- */
 let st = null;
 const W = 1200, H = 900;
-const missions = () => DRAWINGS[st.d - 1].do.map(([n, c]) => { const ids = st.names.map((x, i) => x === n ? i : -1).filter(i => i >= 0); return ids.filter(i => st.brush[i] ? st.brush[i] === c : st.fills[i] === COL[c]).length >= ids.length / 2; });
+const missions = () => (DRAWINGS[ix(st.d)].do || []).map(([n, c]) => { const ids = st.names.map((x, i) => x === n ? i : -1).filter(i => i >= 0); return ids.filter(i => st.brush[i] ? st.brush[i] === c : st.fills[i] === COL[c]).length >= ids.length / 2; });
+const toolBtn = (t, en, es, on) => `<button data-tool="${t}"${on ? ' class="sel"' : ''}>${bi(en, es)}</button>`;
+const cname = c => { $('.cname').innerHTML = `${c} / ${ES_COL[c]}`; };
 function colour(d) {
-  const x = rec(d, 'colour') || {}, D0 = DRAWINGS[d - 1];
-  st = { d, names: regionsOf(d - 1), fills: { ...x.fills }, brush: { ...x.brush }, c: 'red', tool: 'fill', hist: [], t0: Date.now(), warned: false };
-  app.innerHTML = `<div style="${css('colour')}"><div class="top"><button class="pill" data-go="#/day/${d}">‹ Day ${d}</button><h1 style="font-size:30px">${D0.title}</h1></div>
-  <div class="studio"><div class="pic canvas"><div class="base">${drawingSVG(d - 1, st.fills)}</div><canvas width="${W}" height="${H}"></canvas><div class="ink">${drawingSVG(d - 1, {}, true)}</div></div>
-  <div class="side"><div>${D0.do.map(([n, c]) => `<div class="task" style="margin-bottom:8px">${sayBtn(`Colour the ${n} ${c}.`, 'en')}<span>Colour the ${n} ${c}.</span><em>✓</em></div>`).join('')}</div>
-  <div class="tools"><button data-tool="fill" class="sel">Fill</button><button data-tool="brush">Brush</button><button data-tool="eraser">Eraser</button><button data-undo>Undo</button></div>
-  <div class="pal">${Object.keys(COL).map(c => `<button data-c="${c}" aria-label="${c}" style="background:${COL[c]}"${c === 'red' ? ' class="sel"' : ''}></button>`).join('')}</div>
-  <button class="go" data-finish>Finished!</button><div class="msg" role="status" style="font-size:19px"></div></div></div></div>`;
+  const x = cget(d) || {}, D0 = DRAWINGS[ix(d)], F = isF(d), E = F ? [D0.es] : ES_DRAW[d - 1], n = F ? +d.slice(1) : 0;
+  st = { d, names: regionsOf(ix(d)), fills: { ...x.fills }, brush: { ...x.brush }, c: 'red', tool: 'fill', size: 36, hist: [], t0: Date.now(), warned: false };
+  const nav = F ? [`#/colour/f${n > 1 ? n - 1 : FREE.length}`, `#/colour/f${n < FREE.length ? n + 1 : 1}`] : [`#/day/${d}/reading`, `#/day/${d}`];
+  app.innerHTML = `<div style="${css('colour')}"><div class="top"><button class="pill" data-go="${F ? '#/colour' : '#/day/' + d}">‹ ${F ? bi('All drawings', 'Todos los dibujos') : bi(`Day ${d}`, `Día ${d}`)}</button><h1 style="font-size:28px">${bi(D0.title, E[0])}</h1><button class="pill nav" data-go="${nav[0]}">‹ ${bi('Back', 'Atrás')}</button><button class="pill nav" data-go="${nav[1]}">${F ? bi('Next', 'Siguiente') : bi('Skip', 'Saltar')} ›</button></div>
+  <div class="studio"><div class="pic canvas"><div class="base">${drawingSVG(ix(d), st.fills)}</div><canvas width="${W}" height="${H}"></canvas><div class="ink">${drawingSVG(ix(d), {}, true)}</div></div>
+  <div class="side">${F ? '' : `<div>${D0.do.map(([n, c], i) => `<div class="task" style="margin-bottom:8px">${sayBtn(`Colour the ${n} ${c}.`, 'en')}<span>${bi(`Colour the ${n} ${c}.`, `Pinta ${E[i + 1]} de ${ES_COL[c]}.`)}</span><em>✓</em></div>`).join('')}</div>`}
+  <div class="tools">${toolBtn('fill', 'Fill', 'Rellenar', 1)}${toolBtn('brush', 'Brush', 'Pincel')}${toolBtn('eraser', 'Eraser', 'Goma')}<button data-undo>${bi('Undo', 'Deshacer')}</button></div>
+  ${F ? `<div class="sizes">${[[16, 'Thin brush / Pincel fino'], [36, 'Medium brush / Pincel mediano'], [72, 'Thick brush / Pincel grueso']].map(([z, t]) => `<button data-size="${z}" aria-label="${t}"${z === 36 ? ' class="sel"' : ''}><i style="width:${z / 2}px;height:${z / 2}px"></i></button>`).join('')}</div>` : ''}
+  <div class="pal${F ? ' more' : ''}">${Object.keys(COL).slice(0, F ? 20 : 12).map(c => `<button data-c="${c}" aria-label="${c} / ${ES_COL[c]}" style="background:${COL[c]}"${c === 'red' ? ' class="sel"' : ''}></button>`).join('')}</div><div class="cname"></div>
+  ${F ? `<button class="pill" data-clear>${bi('Start again', 'Empezar de nuevo')}</button>` : `<button class="go" data-finish>${bi('Finished!', '¡Terminado!')}</button>`}<div class="msg" role="status" style="font-size:19px"></div></div></div></div>`;
+  cname('red');
   const cv = $('canvas'), g = cv.getContext('2d', { willReadFrequently: true }), box = $('.canvas'), base = $('.base');
   st.g = g; st.cv = cv; st.base = base;
   if (paint[d]) { const im = new Image(), me = st; me.loading = true; im.onload = () => { g.globalCompositeOperation = 'destination-over'; g.drawImage(im, 0, 0, W, H); g.globalCompositeOperation = 'source-over'; me.loading = false; }; im.onerror = () => { me.loading = false; }; im.src = paint[d]; }
@@ -991,7 +1149,7 @@ function colour(d) {
   });
   const stroke = e => {
     const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [], list = evs.length ? evs : [e];
-    g.globalCompositeOperation = st.tool === 'eraser' ? 'destination-out' : 'source-over'; g.strokeStyle = COL[st.c]; g.lineWidth = st.tool === 'eraser' ? 64 : 36;
+    g.globalCompositeOperation = st.tool === 'eraser' ? 'destination-out' : 'source-over'; g.strokeStyle = COL[st.c]; g.lineWidth = st.tool === 'eraser' ? Math.max(64, st.size) : st.size;
     list.forEach(v => { const p = pt(v); g.beginPath(); g.moveTo(...last); g.lineTo(p[0] + .01, p[1]); g.stroke(); last = p; });
     g.globalCompositeOperation = 'source-over';
     const r = under(e); if (r !== null) hits[r] = (hits[r] || 0) + 1;
@@ -1002,28 +1160,41 @@ function colour(d) {
   box.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
   marks();
 }
-// Fill also clears brush strokes that lie inside that region, so the new colour is what you see.
-function wipe(r) {
-  if (!st.brush[r]) return;
-  const el = st.base.querySelector(`[data-r="${r}"]`), g = st.g; delete st.brush[r];
+// Filling clears the brush strokes on the visible part of that region, so the new colour is what you see.
+function shapeOn(g, el) {
   const p = new Path2D(), a = n => +el.getAttribute(n);
   if (el.tagName === 'path') p.addPath(new Path2D(el.getAttribute('d')));
   else if (el.tagName === 'circle') p.arc(a('cx'), a('cy'), a('r'), 0, 7);
-  else if (el.tagName === 'ellipse') p.ellipse(a('cx'), a('cy'), a('rx'), a('ry'), (+(/rotate\((\S+)/.exec(el.getAttribute('transform') || '') || [0, 0])[1]) * Math.PI / 180, 0, 7);
+  else if (el.tagName === 'ellipse') p.ellipse(a('cx'), a('cy'), a('rx'), a('ry'), 0, 0, 7);
   else if (el.tagName === 'rect') p.rect(a('x'), a('y'), a('width'), a('height'));
   else { el.getAttribute('points').split(' ').forEach((q, i) => { const [x, y] = q.split(','); i ? p.lineTo(+x, +y) : p.moveTo(+x, +y); }); p.closePath(); }
-  g.save(); g.scale(W / 800, H / 600); g.globalCompositeOperation = 'destination-out'; g.fill(p); g.restore();
+  const m = el.transform.baseVal.numberOfItems ? el.transform.baseVal.consolidate().matrix : null;
+  g.save(); g.scale(W / 800, H / 600); if (m) g.transform(m.a, m.b, m.c, m.d, m.e, m.f); g.fill(p); g.restore();
+}
+function wipe(r) {
+  delete st.brush[r];
+  const mask = st.mask = st.mask || Object.assign(document.createElement('canvas'), { width: W, height: H }), k = mask.getContext('2d');
+  k.globalCompositeOperation = 'source-over'; k.clearRect(0, 0, W, H);
+  st.base.querySelectorAll('[data-r]').forEach(el => { const n = +el.dataset.r; if (n < r) return; k.globalCompositeOperation = n === r ? 'source-over' : 'destination-out'; shapeOn(k, el); }); // later shapes sit on top
+  st.g.globalCompositeOperation = 'destination-out'; st.g.drawImage(mask, 0, 0); st.g.globalCompositeOperation = 'source-over';
 }
 const setFill = r => st.base.querySelector(`[data-r="${r}"]`).setAttribute('fill', st.fills[r] || '#fff');
 const push = () => { st.hist.push({ f: { ...st.fills }, b: { ...st.brush }, i: st.g.getImageData(0, 0, W, H) }); if (st.hist.length > 6) st.hist.shift(); };
 const marks = () => { const m = missions(); $$('.task').forEach((e, i) => e.classList.toggle('ok', m[i])); return m; };
 function changed() {
-  const x = rec(st.d, 'colour') || {}, now = Date.now(); x.sec = (x.sec || 0) + Math.min(60, Math.round((now - st.t0) / 1000)); st.t0 = now; x.fills = st.fills; x.brush = st.brush;
-  const m = marks(); if (x.done) x.ans = colourAns(m); setRec(st.d, 'colour', x); st.warned = false;
+  const x = cget(st.d) || {}, now = Date.now(); x.sec = (x.sec || 0) + Math.min(60, Math.round((now - st.t0) / 1000)); st.t0 = now; x.fills = st.fills; x.brush = st.brush;
+  const m = marks(); if (x.done) x.ans = colourAns(m); cset(st.d, x); st.warned = false;
   clearTimeout(st.tm); const s = st; st.dirty = true; st.tm = setTimeout(() => flush(s), 500);
 }
 const flush = s => { if (!s || !s.dirty) return; s.dirty = false; const px = s.g.getImageData(0, 0, W, H).data; let any = false; for (let i = 3; i < px.length; i += 64) if (px[i]) { any = true; break; } savePaint(s.d, any ? s.cv.toDataURL('image/png') : null); };
 const colourAns = m => DRAWINGS[st.d - 1].do.map(([n, c], i) => ({ t: m[i] ? 1 : 0, q: `Colour the ${n} ${c}.`, g: m[i] ? c : 'otro color o sin pintar', r: c }));
+
+function centre(from) {
+  let n = 0;
+  app.innerHTML = `<div style="${css('colour')}"><div class="top"><button class="pill" data-go="#/">‹ ${bi('Month', 'Mes')}</button><h1>${bi('Colouring centre', 'Centro de colorear')}</h1></div>
+  ${FREE_CATS.map(([c, en, es]) => `<h2 class="cat">${bi(en, es)}</h2><div class="gal">${FREE.map((f, i) => f.cat !== c ? '' : `<button class="thumb" id="t${i + 1}" data-go="#/colour/f${i + 1}">${picture('f' + (i + 1))}<span>${bi(f.title, f.es)}</span></button>`).join('')}</div>`).join('')}</div>`;
+  if (from) { const e = document.getElementById('t' + from); if (e) e.scrollIntoView({ block: 'center' }); }
+}
 
 /* ---------- parents (español) ---------- */
 let gate = null, open = false;
@@ -1039,21 +1210,23 @@ function parents(d) {
   const rows = Array.from({ length: DAYS }, (_, i) => i + 1).filter(i => KEYS.some(k => rec(i, k)));
   app.innerHTML = `<div class="top"><button class="pill" data-go="#/">‹ Cuaderno</button><h1>Zona de padres</h1></div>
   <div class="panel"><h2>Resumen del mes</h2><div class="scroll"><table><tr><th>Área</th><th>Días hechos</th><th>Aciertos</th></tr>${tot.map(t => `<tr><td>${SUBJ[t.k].es}</td><td>${t.c} de ${DAYS}</td><td class="${cls(t.n ? t : null)}">${t.n ? `${Math.round(t.ok / t.n * 100)} % (${t.ok} de ${t.n})` : 'Sin datos'}</td></tr>`).join('')}</table></div></div>
-  <div class="panel"><h2>Día a día</h2>${rows.length ? `<p style="margin-bottom:8px">Cuentan los aciertos a la primera; en el dibujo, las instrucciones de color que ha seguido. Toca un día para ver cada respuesta.</p><div class="scroll"><table><tr><th>Día</th>${KEYS.map(k => `<th>${SUBJ[k].es}</th>`).join('')}<th>Tiempo</th></tr>${rows.map(i => `<tr><td><button data-go="#/parents/${i}">Día ${i}</button></td>${KEYS.map(k => { const s = score(i, k), x = rec(i, k); return `<td class="${cls(s)}">${s ? `${s.ok}/${s.n}` : x ? 'A medias' : '–'}</td>`; }).join('')}<td>${mins(i)}</td></tr>`).join('')}</table></div>` : '<p>Todavía no hay ejercicios hechos. Cuando complete el primero, aparecerá aquí.</p>'}</div>
+  <div class="panel"><h2>Día a día</h2>${rows.length ? `<p style="margin-bottom:8px">Cuentan los aciertos a la primera; en el dibujo, las instrucciones de color que ha seguido. «Sin hacer» son las que se ha saltado. Toca un día para ver cada respuesta.</p><div class="scroll"><table><tr><th>Día</th>${KEYS.map(k => `<th>${SUBJ[k].es}</th>`).join('')}<th>Tiempo</th></tr>${rows.map(i => `<tr><td><button data-go="#/parents/${i}">Día ${i}</button></td>${KEYS.map(k => { const s = score(i, k), x = rec(i, k); return `<td class="${cls(s)}">${s ? `${s.ok}/${s.n}${s.sk && k !== 'colour' ? `<br><small>${s.sk} sin hacer</small>` : ''}` : x ? 'A medias' : '–'}</td>`; }).join('')}<td>${mins(i)}</td></tr>`).join('')}</table></div>` : '<p>Todavía no hay ejercicios hechos. Cuando complete el primero, aparecerá aquí.</p>'}</div>
   <div class="panel"><h2>Copia de seguridad</h2><p>El progreso se guarda solo en este iPad y en este navegador. Si se borran los datos de Chrome, se pierde. Copia este código y guárdalo en Notas para poder recuperarlo. Incluye las respuestas y los colores de relleno, pero no los trazos del pincel.</p><textarea id="bk" aria-label="Código de la copia">${esc(JSON.stringify(state))}</textarea><div class="row" style="justify-content:flex-start"><button class="pill" data-copy>Copiar código</button><button class="pill" data-restore>Recuperar desde el código pegado</button></div><div class="msg" role="status" style="font-size:18px;margin-top:8px"></div></div>
-  <div class="panel"><h2>Empezar de cero</h2><p style="margin-bottom:12px">Borra todas las respuestas y todos los dibujos.</p><button class="pill" data-wipe="all">Borrar todo</button></div>`;
+  <div class="panel"><h2>Empezar de cero</h2><p style="margin-bottom:12px">Borra todas las respuestas y todos los dibujos, también los del centro de colorear.</p><button class="pill" data-wipe="all">Borrar todo</button></div>`;
 }
 function detail(d) {
-  app.innerHTML = `<div class="top"><button class="pill" data-go="#/parents">‹ Resumen</button><h1>Día ${d}</h1><strong>${mins(d)}</strong></div>${KEYS.map(k => { const x = rec(d, k), s = score(d, k); return `<div class="panel" style="border-color:var(--${k})"><h2 style="color:var(--${k})">${SUBJ[k].es}${s ? `: ${s.ok} de ${s.n} ${k === 'colour' ? 'instrucciones seguidas' : 'a la primera'}` : ''}</h2>${x && x.runs > 1 ? `<p>Lo ha hecho ${x.runs} veces. La primera vez acertó ${x.firstOk}. Abajo está el último intento.</p>` : ''}${k === 'colour' && x ? `<div style="max-width:300px;margin-bottom:10px">${picture(d)}</div>` : ''}${x && x.ans && x.ans.length ? `<div class="scroll"><table class="det"><tr><th>Ejercicio</th><th>${k === 'colour' ? 'Color usado' : 'Su primera respuesta'}</th><th>Correcta</th><th>Resultado</th></tr>${x.ans.map(a => `<tr><td>${esc(a.q)}</td><td>${esc(a.g)}</td><td>${esc(a.r)}</td><td class="${a.t === 1 ? 's3' : a.t ? 's2' : 's1'}">${a.t === 1 ? k === 'colour' ? 'Bien' : 'Bien a la primera' : a.t ? 'Corregido' : 'Para repasar'}</td></tr>`).join('')}</table></div>` : `<p>${x ? 'A medias.' : 'Sin hacer.'}</p>`}</div>`; }).join('')}<button class="pill" data-wipe="${d}">Borrar este día para repetirlo</button>`;
+  app.innerHTML = `<div class="top"><button class="pill" data-go="#/parents">‹ Resumen</button><h1>Día ${d}</h1><strong>${mins(d)}</strong></div>${KEYS.map(k => { const x = rec(d, k), s = score(d, k), qs = k === 'maths' || k === 'english' ? questions(d, k) : [], es = (a, i) => k === 'colour' ? `Pinta ${ES_DRAW[d - 1][i + 1]} de ${ES_COL[a.r]}.` : qs[i] && qs[i].es && !a.q.includes(qs[i].es) ? qs[i].es : '', w = (v, i) => { const t = qs[i] && qs[i].tr && qs[i].tr[v]; return esc(k === 'colour' && ES_COL[v] ? `${v} (${ES_COL[v]})` : t && t !== v ? `${v} (${t})` : v || '–'); }; return `<div class="panel" style="border-color:var(--${k})"><h2 style="color:var(--${k})">${SUBJ[k].es}${s ? `: ${s.ok} de ${s.n} ${k === 'colour' ? 'instrucciones seguidas' : 'a la primera'}` : ''}</h2>${x && x.runs > 1 ? `<p>Lo ha hecho ${x.runs} veces. La primera vez acertó ${x.firstOk}. Abajo está el último intento.</p>` : ''}${k === 'colour' && x ? `<div style="max-width:300px;margin-bottom:10px">${picture(d)}</div>` : ''}${x && x.ans && x.ans.length ? `<div class="scroll"><table class="det"><tr><th>Ejercicio</th><th>${k === 'colour' ? 'Color usado' : 'Su primera respuesta'}</th><th>Correcta</th><th>Resultado</th></tr>${x.ans.map((a, i) => `<tr><td>${es(a, i) ? bi(esc(a.q), esc(es(a, i))) : esc(a.q)}</td><td>${w(a.g, i)}</td><td>${w(a.r, i)}</td><td class="${a.t === 1 ? 's3' : a.t === 2 ? 's2' : a.t < 0 ? 's0' : 's1'}">${a.t === 1 ? k === 'colour' ? 'Bien' : 'Bien a la primera' : a.t === 2 ? 'Bien al segundo intento' : a.t < 0 ? 'Saltado, sin hacer' : 'Para repasar'}${a.sk ? '<br><small>Se lo saltó y luego volvió</small>' : ''}${a.re ? `<br><small>Repetido ${a.re.n === 1 ? '1 vez' : a.re.n + ' veces'}, la última ${a.re.t === 1 ? 'bien' : a.re.t === 2 ? 'bien al segundo intento' : `mal (${w(a.re.g, i)})`}</small>` : ''}</td></tr>`).join('')}</table></div>` : `<p>${x ? 'A medias.' : 'Sin hacer.'}</p>`}</div>`; }).join('')}<button class="pill" data-wipe="${d}">Borrar este día para repetirlo</button>`;
 }
 
 /* ---------- routing and events ---------- */
+let lastF = 0;
 function route() {
   hush();
   if (st) { clearTimeout(st.tm); flush(st); st = null; }
   const [, a, b, c] = location.hash.split('/'), d = +b;
   if (a !== 'parents') { open = false; gate = null; }
   if (a === 'parents') parents(d >= 1 && d <= DAYS ? d : 0);
+  else if (a === 'colour') { const f = /^f(\d+)$/.exec(b || ''); if (f && f[1] >= 1 && f[1] <= FREE.length) { colour(b); lastF = f[1]; } else { scrollTo(0, 0); centre(lastF); lastF = 0; return; } }
   else if (a === 'day' && d >= 1 && d <= DAYS) c === 'colour' ? colour(d) : SUBJ[c] ? exercise(d, c) : day(d);
   else home();
   scrollTo(0, 0);
@@ -1072,22 +1245,25 @@ app.addEventListener('click', e => {
   else if (t.un !== undefined) { if (!cur.over) { cur.seq.splice(+t.un, 1); refresh(); } }
   else if (t.l !== undefined || t.m !== undefined) tapMatch(b);
   else if (t.check !== undefined) check();
-  else if (t.next !== undefined) cur.x.done ? finish() : ask();
-  else if (t.redo !== undefined) { const o = cur.x; cur.x = { ans: [], redo: true, runs: o.runs, firstOk: o.firstOk }; ask(); }
-  else if (t.es !== undefined) { const q = cur.q, h = b.previousElementSibling, on = h.lang !== 'es'; h.lang = on ? 'es' : 'en'; h.textContent = on ? q.es : q.q; b.textContent = on ? 'In English' : 'En español'; $('.q .say').outerHTML = sayBtn(on ? q.es : q.say, on ? 'es' : 'en'); say(on ? q.es : q.say, on ? 'es' : 'en'); }
-  else if (t.hint !== undefined) { b.textContent = cur.q.hint; b.disabled = true; }
+  else if (t.skip !== undefined) forward();
+  else if (t.back !== undefined) back();
+  else if (t.todo !== undefined) { cur.todo = true; cur.i = cur.x.ans.findIndex(a => a.t === -1); ask(); }
+  else if (t.redo !== undefined) { const o = cur.x; cur.x = { ans: [], redo: true, runs: o.runs, firstOk: o.firstOk }; cur.i = 0; cur.todo = false; ask(); }
+  else if (t.hint !== undefined) { b.innerHTML = bi(cur.q.hint, cur.q.hintEs); b.disabled = true; }
   else if (t.tool) { st.tool = t.tool; $$('[data-tool]').forEach(x => x.classList.toggle('sel', x === b)); }
-  else if (t.c) { st.c = t.c; if (st.tool === 'eraser') $('[data-tool="brush"]').click(); $$('[data-c]').forEach(x => x.classList.toggle('sel', x === b)); say(t.c); }
+  else if (t.c) { st.c = t.c; if (st.tool === 'eraser') $('[data-tool="brush"]').click(); $$('[data-c]').forEach(x => x.classList.toggle('sel', x === b)); cname(t.c); say(t.c); }
+  else if (t.size) { st.size = +t.size; $$('[data-size]').forEach(x => x.classList.toggle('sel', x === b)); if (st.tool === 'fill') $('[data-tool="brush"]').click(); }
+  else if (t.clear !== undefined) { if (!t.sure) { t.sure = 1; b.innerHTML = bi('Tap again to rub it all out', 'Toca otra vez para borrarlo todo'); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.innerHTML = bi('Start again', 'Empezar de nuevo'); } }, 4000); return; } push(); st.fills = {}; st.brush = {}; st.g.clearRect(0, 0, W, H); st.names.forEach((_, r) => setFill(r)); changed(); delete b.dataset.sure; b.innerHTML = bi('Start again', 'Empezar de nuevo'); }
   else if (t.undo !== undefined) { const h = st.hist.pop(); if (h) { st.fills = h.f; st.brush = h.b; st.g.putImageData(h.i, 0, 0); st.names.forEach((_, r) => setFill(r)); changed(); } }
   else if (t.finish !== undefined) {
     const m = marks();
-    if (m.includes(false) && !st.warned) { st.warned = true; msg('Look at the list. Something is missing! Tap “Finished!” again to leave it like this.', 'no'); return; }
+    if (m.includes(false) && !st.warned) { st.warned = true; msg('Look at the list. Something is missing! Tap “Finished!” again to leave it like this.', 'no', 'Mira la lista. ¡Falta algo! Toca otra vez «¡Terminado!» para dejarlo así.'); return; }
     const x = rec(st.d, 'colour') || { fills: st.fills, brush: st.brush }; x.done = true; x.ans = colourAns(m); x.at = new Date().toISOString(); setRec(st.d, 'colour', x); chime(true); location.hash = '#/day/' + st.d;
   }
   else if (t.gate !== undefined) { if (+$('#g').value === gate[0] * gate[1]) { open = true; route(); } else msg('No es correcto. Prueba otra vez.', 'no'); }
   else if (t.copy !== undefined) { const a = $('#bk'), m = $('#bk').closest('.panel').querySelector('.msg'); a.value = JSON.stringify(state); const good = () => { m.textContent = 'Código copiado.'; m.className = 'msg ok'; }, man = () => { a.select(); m.textContent = 'Código seleccionado: cópialo tú desde el menú.'; }; navigator.clipboard ? navigator.clipboard.writeText(a.value).then(good, man) : man(); }
-  else if (t.restore !== undefined) { const m = b.closest('.panel').querySelector('.msg'); try { const s = JSON.parse($('#bk').value); if (!s || typeof s.days !== 'object' || Array.isArray(s.days) || !s.days) throw 0; if (t.sure) { state = s; save(); route(); } else { t.sure = 1; b.textContent = 'Toca otra vez para sustituir el progreso actual'; } } catch (_) { m.textContent = 'Ese código no es válido. Pégalo entero.'; m.className = 'msg no'; } }
-  else if (t.wipe) { if (!t.sure) { t.sure = 1; b.textContent = 'Toca otra vez para borrar'; return; } if (t.wipe === 'all') { state = { days: {} }; for (let i = 1; i <= DAYS; i++) savePaint(i, null); } else { delete state.days[t.wipe]; savePaint(t.wipe, null); } save(); route(); }
+  else if (t.restore !== undefined) { const m = b.closest('.panel').querySelector('.msg'); try { const s = JSON.parse($('#bk').value); if (!s || typeof s.days !== 'object' || Array.isArray(s.days) || !s.days) throw 0; if (t.sure) { state = s; state.free = state.free || {}; state.v = 3; save(); route(); } else { t.sure = 1; b.textContent = 'Toca otra vez para sustituir el progreso actual'; } } catch (_) { m.textContent = 'Ese código no es válido. Pégalo entero.'; m.className = 'msg no'; } }
+  else if (t.wipe) { if (!t.sure) { t.sure = 1; b.textContent = 'Toca otra vez para borrar'; return; } if (t.wipe === 'all') { state = { days: {}, free: {}, v: 3 }; for (let i = 1; i <= DAYS; i++) savePaint(i, null); for (let i = 1; i <= FREE.length; i++) savePaint('f' + i, null); } else { delete state.days[t.wipe]; savePaint(t.wipe, null); } save(); route(); }
 });
 window.__wb = { questions, YAY, COL: Object.keys(COL) };
 openDB().then(route);
